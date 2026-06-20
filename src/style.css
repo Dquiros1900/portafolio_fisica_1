@@ -1,296 +1,137 @@
-:root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #fff;
-  --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+@import "tailwindcss";
 
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --mono: ui-monospace, Consolas, monospace;
+@layer components {
+  /* =========================================
+     1. NAVEGACIÓN Y ESTRUCTURA BASE
+     ========================================= */
+  .cuerpo-pagina { @apply bg-slate-900 text-slate-100 font-sans; }
+  .navbar { @apply sticky top-0 bg-slate-900/80 backdrop-blur-md border-b border-slate-800 py-6 px-4 flex justify-between items-center; }
+  .nav-logo { @apply text-lg font-bold text-cyan-400 uppercase tracking-wider; }
+  .nav-menu { @apply flex space-x-6 text-sm font-medium text-slate-300; }
+  .nav-enlace { @apply hover:text-cyan-400 transition-colors; }
 
-  font: 18px/145% var(--sans);
-  letter-spacing: 0.18px;
-  color-scheme: light dark;
-  color: var(--text);
-  background: var(--bg);
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  /* =========================================
+     2. ENCABEZADOS Y CONTENEDOR PRINCIPAL
+     ========================================= */
+  .header-principal { @apply text-center py-16 px-4; }
+  .titulo-principal { @apply text-4xl font-extrabold text-cyan-400; }
+  .subtitulo-principal { @apply text-slate-400 mt-2 text-lg; }
+  .contenedor-main { @apply max-w-5xl mx-auto px-4 mt-8 pb-24; }
+  .titulo-seccion { @apply text-2xl font-bold text-white mb-6; }
 
-  @media (max-width: 1024px) {
-    font-size: 16px;
+  /* =========================================
+     3. TARJETAS DE BITÁCORA
+     ========================================= */
+  .grid-tarjetas { @apply grid gap-6 grid-cols-1 md:grid-cols-2; }
+  .tarjeta { @apply bg-slate-800/40 rounded-xl p-6; }
+  .tarjeta-etiqueta { @apply text-xs uppercase font-bold text-cyan-400; }
+  .tarjeta-titulo { @apply text-lg font-bold text-white mt-1; }
+  .tarjeta-subtitulo { @apply font-bold text-white; }
+  .tarjeta-texto { @apply text-slate-400 text-sm mt-2; }
+  .tarjeta-texto-claro { @apply text-sm text-slate-300 mt-2; }
+  .linea-divisora { @apply border-t border-slate-700/50 my-4 w-full; }
+  
+  /* =========================================
+     4. ELEMENTOS INTERNOS (CÓDIGO, ACORDEÓN, JUSTIFICACIÓN)
+     ========================================= */
+  .codigo-bloque { @apply bg-slate-900/60 rounded-lg p-3 font-mono text-cyan-300 text-center mt-2 block; }
+  .codigo-inline { @apply text-cyan-300 font-mono text-xs; }
+  
+  .caja-justificacion { @apply border-l-2 border-cyan-500 pl-3 mt-2; }
+  
+  .acordeon-contenedor { @apply text-xs text-slate-400 mt-2 cursor-pointer; }
+  .acordeon-resumen { @apply text-cyan-400 hover:text-cyan-300 font-medium; }
+
+  /* =========================================
+     5. SECCIÓN MULTIMEDIA Y SIMULACIONES
+     ========================================= */
+  .seccion-multimedia { @apply mt-16 pt-12 border-t border-slate-800; }
+  .tarjeta-multimedia { @apply bg-slate-800/40 border border-slate-700 rounded-xl p-6 mb-6; }
+  .titulo-multimedia { @apply text-xl font-bold text-cyan-400 mb-2; }
+  .contenedor-canvas { @apply flex justify-center bg-slate-900 rounded-lg border border-slate-800 p-4; }
+  .cont-3D { @apply w-full h-80 bg-slate-950 rounded border border-slate-700 overflow-hidden cursor-crosshair; }
+  
+  /* Clases nuevas para los controles de simulaciones interactivas */
+  .controles-interactivos { @apply flex items-center gap-4 mb-4 bg-slate-900 p-3 rounded border border-slate-700; }
+  .etiqueta-control { @apply text-sm font-bold text-slate-300 whitespace-nowrap; }
+  .slider-control { @apply w-full cursor-pointer accent-cyan-400; }
+  .display-control { @apply text-cyan-400 font-mono font-bold w-12 text-right; }
+  .canvas-simulacion { @apply max-w-full bg-slate-950 rounded; }
+
+  /*Componentes del hud de simulacion*/
+  .contenedor-simulacion-hud { 
+    @apply bg-slate-950 rounded-xl border border-slate-800 p-4; 
   }
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
-    --border: #2e303a;
-    --code-bg: #1f2028;
-    --accent: #c084fc;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(192, 132, 252, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
-    --shadow:
-      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+  
+  .hud-barra-datos { 
+    @apply grid grid-cols-1 sm:grid-cols-3 gap-2 mb-4 bg-slate-900/60 p-3 rounded-lg border border-slate-800 text-xs font-mono; 
   }
-
-  #social .button-icon {
-    filter: invert(1) brightness(2);
+  
+  .hud-item-etiqueta { 
+    @apply text-slate-400; 
   }
-}
-
-body {
-  margin: 0;
-}
-
-h1,
-h2 {
-  font-family: var(--heading);
-  font-weight: 500;
-  color: var(--text-h);
-}
-
-h1 {
-  font-size: 56px;
-  letter-spacing: -1.68px;
-  margin: 32px 0;
-  @media (max-width: 1024px) {
-    font-size: 36px;
-    margin: 20px 0;
+  
+  /* Variaciones de color para cada tipo de dato físico */
+  .hud-valor-cyan { 
+    @apply text-cyan-400 font-bold; 
   }
-}
-h2 {
-  font-size: 24px;
-  line-height: 118%;
-  letter-spacing: -0.24px;
-  margin: 0 0 8px;
-  @media (max-width: 1024px) {
-    font-size: 20px;
+  
+  .hud-valor-emerald { 
+    @apply text-emerald-400 font-bold; 
   }
-}
-p {
-  margin: 0;
-}
-
-code,
-.counter {
-  font-family: var(--mono);
-  display: inline-flex;
-  border-radius: 4px;
-  color: var(--text-h);
-}
-
-code {
-  font-size: 15px;
-  line-height: 135%;
-  padding: 4px 8px;
-  background: var(--code-bg);
-}
-
-.counter {
-  font-size: 16px;
-  padding: 5px 10px;
-  border-radius: 5px;
-  color: var(--accent);
-  background: var(--accent-bg);
-  border: 2px solid transparent;
-  transition: border-color 0.3s;
-  margin-bottom: 24px;
-
-  &:hover {
-    border-color: var(--accent-border);
+  
+  .hud-valor-amber { 
+    @apply text-amber-400 font-bold; 
   }
-  &:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-  }
-}
-
-.hero {
-  position: relative;
-
-  .base,
-  .framework,
-  .vite {
-    inset-inline: 0;
-    margin: 0 auto;
+  
+  .canvas-envoltura { 
+    @apply flex justify-center; 
   }
 
-  .base {
-    width: 170px;
-    position: relative;
-    z-index: 0;
+  
+  /* Nuevos componentes para la simulación de Trabajo y Energía */
+  .hud-barra-datos-grid {
+    @apply grid grid-cols-1 sm:grid-cols-4 gap-2 mb-4 bg-slate-900/60 p-3 rounded-lg border border-slate-800 text-xs font-mono items-center;
   }
 
-  .framework,
-  .vite {
-    position: absolute;
+  .hud-item-divisor {
+    @apply border-r border-slate-800 pr-2;
   }
 
-  .framework {
-    z-index: 1;
-    top: 34px;
-    height: 28px;
-    transform: perspective(2000px) rotateZ(300deg) rotateX(44deg) rotateY(39deg)
-      scale(1.4);
+  .btn-simulacion {
+    @apply ml-4 bg-cyan-600 hover:bg-cyan-500 text-white font-bold py-1 px-4 rounded text-sm transition-colors border border-cyan-500;
   }
 
-  .vite {
-    z-index: 0;
-    top: 107px;
-    height: 26px;
-    width: auto;
-    transform: perspective(2000px) rotateZ(300deg) rotateX(40deg) rotateY(39deg)
-      scale(0.8);
+  /* Variaciones de color para la montaña rusa */
+  .hud-valor-purple { 
+    @apply text-purple-400 font-bold; 
   }
-}
-
-#app {
-  width: 1126px;
-  max-width: 100%;
-  margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border);
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
-}
-
-#center {
-  display: flex;
-  flex-direction: column;
-  gap: 25px;
-  place-content: center;
-  place-items: center;
-  flex-grow: 1;
-
-  @media (max-width: 1024px) {
-    padding: 32px 20px 24px;
-    gap: 18px;
-  }
-}
-
-#next-steps {
-  display: flex;
-  border-top: 1px solid var(--border);
-  text-align: left;
-
-  & > div {
-    flex: 1 1 0;
-    padding: 32px;
-    @media (max-width: 1024px) {
-      padding: 24px 20px;
-    }
+  
+  .hud-valor-rose { 
+    @apply text-rose-400 font-bold; 
   }
 
-  .icon {
-    margin-bottom: 16px;
-    width: 22px;
-    height: 22px;
+
+  /*6. CONTROLES Y HUD AVANZADOS (Módulos 4 y 5)*/
+    
+  
+  /* Grid para cuando hay muchos sliders (ej. Colisiones) */
+  .controles-multiples {
+    @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-4 bg-slate-900 p-4 rounded-lg border border-slate-700 items-end;
   }
 
-  @media (max-width: 1024px) {
-    flex-direction: column;
-    text-align: center;
+  /* Grupo individual dentro de los controles múltiples */
+  .control-grupo {
+    @apply flex flex-col gap-1;
   }
-}
-
-#docs {
-  border-right: 1px solid var(--border);
-
-  @media (max-width: 1024px) {
-    border-right: none;
-    border-bottom: 1px solid var(--border);
-  }
-}
-
-#next-steps ul {
-  list-style: none;
-  padding: 0;
-  display: flex;
-  gap: 8px;
-  margin: 32px 0 0;
-
-  .logo {
-    height: 18px;
+  
+  /* Contenedor flexible interno para el slider y su valor */
+  .control-slider-fila {
+    @apply flex items-center gap-2;
   }
 
-  a {
-    color: var(--text-h);
-    font-size: 16px;
-    border-radius: 6px;
-    background: var(--social-bg);
-    display: flex;
-    padding: 6px 12px;
-    align-items: center;
-    gap: 8px;
-    text-decoration: none;
-    transition: box-shadow 0.3s;
-
-    &:hover {
-      box-shadow: var(--shadow);
-    }
-    .button-icon {
-      height: 18px;
-      width: 18px;
-    }
-  }
-
-  @media (max-width: 1024px) {
-    margin-top: 20px;
-    flex-wrap: wrap;
-    justify-content: center;
-
-    li {
-      flex: 1 1 calc(50% - 8px);
-    }
-
-    a {
-      width: 100%;
-      justify-content: center;
-      box-sizing: border-box;
-    }
-  }
-}
-
-#spacer {
-  height: 88px;
-  border-top: 1px solid var(--border);
-  @media (max-width: 1024px) {
-    height: 48px;
-  }
-}
-
-.ticks {
-  position: relative;
-  width: 100%;
-
-  &::before,
-  &::after {
-    content: '';
-    position: absolute;
-    top: -4.5px;
-    border: 5px solid transparent;
-  }
-
-  &::before {
-    left: 0;
-    border-left-color: var(--border);
-  }
-  &::after {
-    right: 0;
-    border-right-color: var(--border);
+  /* HUD extendido a 5 columnas para el cohete */
+  .hud-barra-datos-5 {
+    @apply grid grid-cols-2 sm:grid-cols-5 gap-2 mb-4 bg-slate-900/60 p-3 rounded-lg border border-slate-800 text-xs font-mono items-center;
   }
 }

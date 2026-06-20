@@ -1,13 +1,675 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>portafolio_fisica_1</title>
+    <title>Portafolio Física I - U CENFOTEC</title>
+    <link rel="stylesheet" href="/src/style.css" />
   </head>
-  <body>
-    <div id="app"></div>
+  <body class="cuerpo-pagina">
+    
+    <nav class="navbar">
+      <span class="nav-logo">FÍSICA 1</span>
+      <div class="nav-menu">
+        <a href="#inicio" class="nav-enlace">Inicio</a>
+        <a href="#bitacora" class="nav-enlace">Bitácora</a>
+        <a href="#multimedia" class="nav-enlace">Multimedia y Animaciones</a>
+        <a href="#codigo-fisico" class="nav-enlace">Código Físico</a>
+      </div>
+    </nav>
+
+    <header id="inicio" class="header-principal">
+      <h1 class="titulo-principal">Portafolio de Física 1</h1>
+      <p class="subtitulo-principal">Universidad Cenfotec • Cuatrimestre 2, 2026</p>
+    </header>
+
+    <main class="contenedor-main">
+      <h2 class="titulo-seccion">Bitácora de Aprendizaje</h2>
+      
+      <section id="bitacora" class="grid-tarjetas">
+        
+        <div class="tarjeta">
+          <span class="tarjeta-etiqueta">Semana 2 • Tema 1</span>
+          <h3 class="tarjeta-titulo">Movimiento en Tres Dimensiones</h3>
+          <p class="tarjeta-texto">
+            Es el desplazamiento de una partícula u objeto que ocurre de forma simultánea en los tres ejes del espacio (x, y, z). 
+            A diferencia del movimiento plano, requiere de un vector de posición tridimensional para describir su trayectoria, velocidad y aceleración en cualquier instante de tiempo.
+          </p>
+          
+          <code class="codigo-bloque">r(t) = x(t)i + y(t)j + z(t)k</code>
+          <hr class="linea-divisora">
+          
+          <h4 class="tarjeta-subtitulo">Aplicación en Software</h4>
+          <p class="tarjeta-texto-claro">
+            Simulación de la dispersión de partículas tridimensionales para un efecto de fuegos artificiales en un motor de juego (Physics Engine). 
+            Cada chispa generada tras la explosión se modela como una partícula independiente que se desplaza en un espacio tridimensional cartesiano (x, y, z) partiendo de un punto de origen común.
+          </p>
+          
+          <details class="acordeon-contenedor">
+            <summary class="acordeon-resumen">Concepto físico aplicado</summary>
+            <p class="mt-2 text-slate-300 text-sm">
+              Para calcular la nueva posición espacial de cada partícula en cada fotograma (frame) del juego, el motor de física aplica las ecuaciones cinemáticas de movimiento tridimensional con aceleración constante (gravedad acelerando únicamente en el eje vertical y).
+              La posición de la partícula en cualquier instante de tiempo está dada por el vector de posición.
+            </p>
+          </details>
+          <hr class="linea-divisora">
+          
+          <div class="caja-justificacion">
+            <h4 class="tarjeta-subtitulo">Justificación</h4>
+            <p class="tarjeta-texto">
+              Si el programador intentara usar trayectorias precalculadas (fijas) o animaciones hechas a mano, todas las explosiones se verían idénticas, consumiendo una cantidad masiva de memoria de video al almacenar miles de fotogramas de animación.
+            </p>
+          </div>
+        </div>
+
+        <div class="tarjeta">
+          <span class="tarjeta-etiqueta">Semana 2 • Tema 2</span>
+          <h3 class="tarjeta-titulo">Movimiento Circular Uniforme</h3>
+          <p class="tarjeta-texto">
+            Es el movimiento de un objeto que se desplaza describiendo una trayectoria circular con una rapidez constante.
+            Aunque la magnitud de la velocidad no cambia, su dirección se modifica continuamente en cada instante, 
+            lo que genera una aceleración dirigida radialmente hacia el centro del círculo, conocida como aceleración centrípeta.
+          </p>
+          
+          <code class="codigo-bloque">x = r · cos(w·t)  |  y = r · sin(w·t)</code>
+          <hr class="linea-divisora">
+          
+          <h4 class="tarjeta-subtitulo">Aplicación en Software</h4>
+          <p class="tarjeta-texto-claro">
+            Implementación de un Sistema de Cámara Orbital en Tercera Persona (Orbit Camera System) en un motor de videojuegos 3D. 
+            Cuando el jugador mueve el mouse o el stick del control para girar la perspectiva alrededor del personaje, la cámara ejecuta un MCU. Mantiene una distancia de radio fija (r) respecto al centro del personaje y calcula su nueva posición espacial en los ejes x y z del mundo virtual aplicando la velocidad angular impartida por el usuario.
+          </p>
+          
+          <details class="acordeon-contenedor">
+            <summary class="acordeon-resumen">Concepto físico aplicado</summary>
+            <p class="mt-2 text-slate-300 text-sm">
+              En la programación de gráficos o cámaras, para calcular la posición de un objeto en un círculo a lo largo del tiempo basándonos en su velocidad angular constante (w), el motor traduce las coordenadas polares a coordenadas cartesianas (x, y) en cada fotograma mediante las ecuaciones descritas anteriormente.
+            </p>
+          </details>
+          <hr class="linea-divisora">
+          
+          <div class="caja-justificacion">
+            <h4 class="tarjeta-subtitulo">Justificación</h4>
+            <p class="tarjeta-texto">
+              Si el programador intentara mover la cámara sumando valores fijos lineales en los ejes cartesianos (ej. x += 1, z += 1), la cámara se alejará en diagonal rompiendo la perspectiva esférica.
+              Al modelar el sistema con las ecuaciones cinemáticas del MCU, la cámara describe una órbita perfecta y fluida.
+            </p>
+          </div>
+        </div>
+
+        <div class="tarjeta">
+          <span class="tarjeta-etiqueta">Semana 3 • Tema 3</span>
+          <h3 class="tarjeta-titulo">Fuerza Centrípeta</h3>
+          <p class="tarjeta-texto">
+            Es la fuerza neta que actúa sobre un objeto en movimiento curvilíneo, dirigida hacia el centro de curvatura o eje de rotación, la cual obliga al objeto a cambiar constantemente su trayectoria para seguir una curva.
+          </p>
+          
+          <code class="codigo-bloque">Fc = (m · v²) / r</code>
+          <hr class="linea-divisora">
+          
+          <h4 class="tarjeta-subtitulo">Aplicación en Software</h4>
+          <p class="tarjeta-texto-claro">
+            Programación de las mecánicas de tracción y agarre de neumáticos en motores de físicas para simuladores de conducción automovilística (como Assetto Corsa o iRacing).
+          </p>
+          
+          <details class="acordeon-contenedor">
+            <summary class="acordeon-resumen">Concepto físico aplicado</summary>
+            <p class="mt-2 text-slate-300 text-sm">
+              Se evalúa la relación matemática entre la masa del vehículo, su velocidad de entrada a la curva y el radio de giro para calcular la fuerza de fricción lateral (fuerza centrípeta) que los neumáticos deben proporcionar contra el asfalto para mantener el coche en la trayectoria.
+            </p>
+          </details>
+          <hr class="linea-divisora">
+          
+          <div class="caja-justificacion">
+            <h4 class="tarjeta-subtitulo">Justificación</h4>
+            <p class="tarjeta-texto">
+              Se emplea el cálculo de la fuerza centrípeta en tiempo real en lugar de rutinas de giro predefinidas porque permite al simulador evaluar dinámicamente la "pérdida de tracción". Si la velocidad del usuario exige una fuerza centrípeta mayor a la que permite el coeficiente de fricción del neumático simulado, el motor físico genera un derrape (sobreviraje o subviraje) de manera natural y matemáticamente exacta.
+            </p>
+          </div>
+        </div>
+
+          <div class="tarjeta">
+            <span class="tarjeta-etiqueta">Semana 3 • Tema 4</span>
+            <h3 class="tarjeta-titulo">Fuerzas Elásticas (Ley de Hooke)</h3>
+            <p class="tarjeta-texto">
+              Es la fuerza de restitución que ejerce un material u objeto elástico al ser estirado o comprimido. Esta fuerza es directamente proporcional a la distancia de la deformación y actúa en la dirección opuesta al desplazamiento.
+            </p>
+            
+            <code class="codigo-bloque">F = -k · x</code>
+            <hr class="linea-divisora">
+            
+            <h4 class="tarjeta-subtitulo">Aplicación en Software</h4>
+            <p class="tarjeta-texto-claro">
+              El efecto de rebote al llegar al final de una lista (rubber-band scrolling) en las interfaces de sistemas operativos móviles (como iOS o Android).
+            </p>
+
+            <details class="acordeon-contenedor">
+              <summary class="acordeon-resumen">Concepto físico aplicado</summary>
+              <p class="mt-2 text-slate-300 text-sm">
+                Se aplica el principio de restitución elástica sobre la inercia del desplazamiento táctil. Cuando el usuario arrastra la interfaz más allá del límite permitido de la pantalla (el desplazamiento x), el sistema calcula una fuerza de atracción inversa que aumenta progresivamente cuanto más se aleja la vista de su punto de reposo.
+              </p>
+            </details>
+            <hr class="linea-divisora">
+            
+            <div class="caja-justificacion">
+              <h4 class="tarjeta-subtitulo">Justificación</h4>
+              <p class="tarjeta-texto">
+                Se utiliza la física de resortes elásticos acoplada a un factor de amortiguamiento en lugar de límites rígidos o transiciones de animación tradicionales (como CSS ease-in-out). La integración de esta física garantiza una respuesta cinética orgánica e ininterrumpida; el usuario percibe el peso virtual de la interfaz, logrando una experiencia táctil intuitiva que es matemáticamente imposible de replicar con animaciones de tiempo fijo.
+              </p>
+            </div>
+          </div>
+          <div class="tarjeta">
+            <span class="tarjeta-etiqueta">Semana 4 • Tema 5</span>
+            <h3 class="tarjeta-titulo">Trabajo y Energía Cinética</h3>
+            <p class="tarjeta-texto">
+              El trabajo (<code class="codigo-inline">W</code>) es la transferencia de energía mecánica mediante una fuerza aplicada a lo largo de un desplazamiento. Según el teorema trabajo-energía, el trabajo neto realizado sobre un objeto es exactamente igual al cambio en su energía cinética (<code class="codigo-inline">ΔK</code>).
+            </p>
+            
+            <code class="codigo-bloque">W = F · Δx · cos(θ)  |  K = ½ · m · v²</code>
+            <hr class="linea-divisora">
+            
+            <h4 class="tarjeta-subtitulo">Aplicación en Software</h4>
+            <p class="tarjeta-texto-claro">
+              Modelado de sistemas de daño físico en motores de juego. Al calcular la energía cinética perdida por un proyectil al colisionar con un objeto, el motor determina el grado de deformación o ruptura de la malla 3D basándose en la masa y la velocidad real del impacto.
+            </p>
+            
+            <details class="acordeon-contenedor">
+              <summary class="acordeon-resumen">Concepto físico aplicado</summary>
+              <p class="mt-2 text-slate-300 text-sm">
+                El sistema utiliza la relación <code class="codigo-inline">W = ΔK</code> para convertir la energía del movimiento en cambios de estado dentro del juego. Esto permite transiciones deterministas y realistas en lugar de animaciones predefinidas.
+              </p>
+            </details>
+            <hr class="linea-divisora">
+            
+            <div class="caja-justificacion">
+              <h4 class="tarjeta-subtitulo">Justificación</h4>
+              <p class="tarjeta-texto">
+                Se utiliza este modelo para garantizar coherencia física. Calcular el daño mediante variables cinemáticas permite una respuesta visual única y precisa para cada impacto, optimizando la credibilidad del entorno virtual.
+              </p>
+            </div>
+          </div>
+
+          <div class="tarjeta">
+            <span class="tarjeta-etiqueta">Semana 4 • Tema 6</span>
+            <h3 class="tarjeta-titulo">Conservación de la Energía Mecánica</h3>
+            <p class="tarjeta-texto">
+              En ausencia de fuerzas disipativas (como la fricción), la suma de la energía potencial (<code class="codigo-inline">U</code>) y cinética (<code class="codigo-inline">K</code>) permanece constante en un sistema cerrado (<code class="codigo-inline">Ei = Ef</code>).
+            </p>
+            
+            <code class="codigo-bloque">U + K = constante</code>
+            <hr class="linea-divisora">
+            
+            <h4 class="tarjeta-subtitulo">Aplicación en Software</h4>
+            <p class="tarjeta-texto-claro">
+              Desarrollo de trayectorias en juegos de plataformas o simuladores (ej. montañas rusas). El motor calcula la conversión constante entre energía potencial y cinética para mover objetos a lo largo de pendientes sin necesidad de integrar fuerzas complejas en cada fotograma.
+            </p>
+            
+            <details class="acordeon-contenedor">
+              <summary class="acordeon-resumen">Concepto físico aplicado</summary>
+              <p class="mt-2 text-slate-300 text-sm">
+                Al aplicar la ley de conservación, el motor predice el estado final de un objeto (como la altura máxima alcanzada por un proyectil) utilizando estados iniciales, evitando el alto costo computacional de la integración numérica paso a paso.
+              </p>
+            </details>
+            <hr class="linea-divisora">
+            
+            <div class="caja-justificacion">
+              <h4 class="tarjeta-subtitulo">Justificación</h4>
+              <p class="tarjeta-texto">
+                La conservación de energía permite simulaciones fluidas y estables. Es una técnica de optimización fundamental que asegura un comportamiento matemáticamente predecible y eficiente para la CPU, incluso en entornos con múltiples objetos interactuando simultáneamente.
+              </p>
+            </div>
+          </div>
+          <div class="tarjeta">
+            <span class="tarjeta-etiqueta">Semana 5 • Tema 7</span>
+            <h3 class="tarjeta-titulo">Impulso y Masa Variable (Propulsión)</h3>
+            <p class="tarjeta-texto">
+              El Impulso es una magnitud vectorial que mide el efecto de una fuerza sobre un cuerpo en un intervalo de tiempo. En la propulsión a chorro, se genera mediante el principio de masa variable: un sistema expulsa continuamente parte de su propia masa hacia atrás, generando una fuerza de reacción (empuje) hacia adelante.
+            </p>
+            
+            <code class="codigo-bloque">F = (dm/dt) · v_escape  |  a(t) = F / m(t)</code>
+            <hr class="linea-divisora">
+            
+            <h4 class="tarjeta-subtitulo">Aplicación en Software</h4>
+            <p class="tarjeta-texto-claro">
+              Desarrollo de mecánicas de vuelo en motores de físicas para videojuegos espaciales. El motor modela la nave como un sistema de masa variable. Al acelerar, el script simula el consumo de combustible en tiempo real, alterando directamente el peso del objeto y su respuesta física al impulso.
+            </p>
+            
+            <details class="acordeon-contenedor">
+              <summary class="acordeon-resumen">Concepto físico aplicado</summary>
+              <p class="mt-2 text-slate-300 text-sm">
+                El software aplica la Tercera Ley de Newton integrada al ciclo Delta Time. En cada fotograma, el algoritmo resta la porción de masa quemada a la masa total de la nave y recalcula la aceleración instantánea dividiendo la fuerza de empuje constante entre la nueva masa reducida, generando una aceleración hiperbólica.
+              </p>
+            </details>
+            <hr class="linea-divisora">
+            
+            <div class="caja-justificacion">
+              <h4 class="tarjeta-subtitulo">Justificación</h4>
+              <p class="tarjeta-texto">
+                Programar la propulsión simulando la pérdida real de masa garantiza un comportamiento dinámico auténtico. Permite mecánicas donde la nave cambia su inercia gradualmente, volviéndose más ágil al vaciarse el tanque, lo que transfiere un realismo matemático que dota de peso y coherencia al control virtual.
+              </p>
+            </div>
+          </div>
+
+        <div class="tarjeta">
+          <span class="tarjeta-etiqueta">Semana 5 • Tema 8</span>
+          <h3 class="tarjeta-titulo">Colisiones Inelásticas y Momentos</h3>
+          <p class="tarjeta-texto">
+            Una colisión inelástica es un impacto donde la energía cinética del sistema no se conserva (se disipa en deformación), aunque el momento lineal total permanece inalterado. En un choque perfectamente inelástico, los cuerpos se acoplan y se mueven juntos con una única velocidad final tras el impacto.
+          </p>
+          
+          <code class="codigo-bloque">m₁·v₁ + m₂·v₂ = (m₁ + m₂)·vf</code>
+          <hr class="linea-divisora">
+          
+          <h4 class="tarjeta-subtitulo">Aplicación en Software</h4>
+          <p class="tarjeta-texto-claro">
+            Sistemas de resolución de colisiones (Collision Resolution Solvers) en motores físicos 2D. Se utiliza para programar eventos donde dos objetos virtuales deben incrustarse tras chocar, como un proyectil que impacta y se clava en un bloque móvil, o dos vehículos que se arrastran juntos.
+          </p>
+          
+          <details class="acordeon-contenedor">
+            <summary class="acordeon-resumen">Concepto físico aplicado</summary>
+            <p class="mt-2 text-slate-300 text-sm">
+              Al detectarse la intersección de las hitboxes, el motor interrumpe la cinemática estándar y ejecuta un algoritmo de Conservación del Momento Lineal. Lee las masas y velocidades previas, calcula algebraicamente el vector de la nueva velocidad final (vf), y fusiona las coordenadas asignándoles esa velocidad compartida.
+            </p>
+          </details>
+          <hr class="linea-divisora">
+          
+          <div class="caja-justificacion">
+            <h4 class="tarjeta-subtitulo">Justificación</h4>
+            <p class="tarjeta-texto">
+              Utilizar este principio permite al software resolver impactos complejos instantáneamente mediante un cálculo directo en un solo ciclo de la CPU. Asegura que el choque transfiera la inercia de manera estrictamente proporcional a las masas involucradas, haciendo que los impactos se sientan estables sin sobrecargar el procesador.
+            </p>
+          </div>
+        </div>
+
+      </section>
+
+      <section id="multimedia" class="seccion-multimedia">
+        <h2 class="titulo-seccion">Multimedia y Simulaciones</h2>
+        
+        <div class="tarjeta-multimedia">
+          <h3 class="titulo-multimedia">Simulación: Explosión de Partículas 3D</h3>
+          <p class="tarjeta-texto mb-4">
+            Explora el movimiento cinemático tridimensional. Cada partícula nace en el origen <code class="codigo-inline">(0,0,0)</code> con un vector de velocidad aleatorio, siendo afectada en tiempo real por una aceleración constante (gravedad) únicamente en su eje vertical.
+          </p>
+          <div id="contenedor-3d" class="cont-3D"></div>
+        </div>
+
+        <div class="tarjeta-multimedia">
+          <h3 class="titulo-multimedia">Simulación: Cámara Orbital (MCU)</h3>
+          <p class="tarjeta-texto mb-4">
+            Observa cómo el punto exterior (cámara) orbita al punto central (personaje) aplicando las ecuaciones paramétricas: <br>
+            <code class="codigo-inline">x = r · cos(w·t)</code> y <code class="codigo-inline">y = r · sin(w·t)</code>
+          </p>
+          
+          <div class="contenedor-canvas">
+            <canvas id="mcuCanvas" width="400" height="300" class="canvas-simulacion"></canvas>
+          </div>
+        </div>
+
+        <div class="tarjeta-multimedia">
+          <h3 class="titulo-multimedia">Simulación: Tracción y Fuerza Centrípeta</h3>
+          <p class="tarjeta-texto mb-4">
+            Controla la velocidad del coche. Si la velocidad exige una Fuerza Centrípeta (Fc) mayor al límite de fricción de los neumáticos, el coche perderá el agarre y derrapará por la tangente.
+          </p>
+          
+          <div class="controles-interactivos">
+            <label class="etiqueta-control">Velocidad (v):</label>
+            <input type="range" id="slider-velocidad" min="1" max="10" value="4" class="slider-control">
+            <span id="display-velocidad" class="display-control">4.0</span>
+          </div>
+
+          <div class="contenedor-canvas">
+            <canvas id="centripetaCanvas" width="500" height="350" class="canvas-simulacion"></canvas>
+          </div>
+        </div>
+          <div class="tarjeta-multimedia">
+            <h3 class="titulo-multimedia">Simulación: Ley de Hooke y Rebote de Interfaz (UI)</h3>
+            <p class="tarjeta-texto mb-4">
+              Haz clic sobre la tarjeta interactiva de "Mensajes" y arrástrala hacia abajo. Al soltarla, la Ley de Hooke calculará la fuerza de restitución para devolverla a su origen con un rebote orgánico.
+            </p>
+            
+            <div class="controles-interactivos">
+              <label class="etiqueta-control">Rigidez del Resorte (k):</label>
+              <input type="range" id="slider-elasticidad" min="0.05" max="0.25" step="0.01" value="0.12" class="slider-control">
+              <span id="display-elasticidad" class="display-control">0.12</span>
+            </div>
+
+            <div class="contenedor-simulacion-hud">
+            
+              <div class="hud-barra-datos">
+                <div class="hud-item-etiqueta">
+                  Estiramiento: <span id="hud-estiramiento" class="hud-valor-cyan">0.0 px</span>
+                </div>
+                <div class="hud-item-etiqueta">
+                  Fuerza Restitución: <span id="hud-fuerza" class="hud-valor-emerald">0.00 N</span>
+                </div>
+                <div class="hud-item-etiqueta">
+                  Velocidad (v): <span id="hud-velocidad" class="hud-valor-amber">0.00 px/f</span>
+                </div>
+              </div>
+
+              <div class="canvas-envoltura">
+                <canvas id="hookeCanvas" width="500" height="320" class="canvas-simulacion"></canvas>
+              </div>
+            </div>
+          </div>
+          <div class="tarjeta-multimedia">
+            <h3 class="titulo-multimedia">Simulación: Trabajo y Disipación de Energía</h3>
+            <p class="tarjeta-texto mb-4">
+              Aplica una Fuerza de empuje al bloque. El simulador calculará el trabajo inicial y su velocidad resultante. Luego, la fricción disipará la energía hasta detenerlo.
+            </p>
+            
+            <div class="controles-interactivos">
+              <label class="etiqueta-control">Fuerza Empuje (N):</label>
+              <input type="range" id="slider-fuerza" min="10" max="100" step="5" value="50" class="slider-control">
+              <span id="display-fuerza" class="display-control">50 N</span>
+              <button id="btn-empujar" class="btn-simulacion">
+                Empujar
+              </button>
+            </div>
+
+            <div class="contenedor-simulacion-hud">
+              <div class="hud-barra-datos-grid">
+                
+                <div class="hud-item-etiqueta hud-item-divisor">
+                  <span class="text-slate-500 font-bold">INIT:</span> 
+                  <span id="hud-energia-inicial" class="text-white font-bold">0.00 J</span> / 
+                  <span id="hud-velocidad-inicial" class="text-white font-bold">0.00 m/s</span>
+                </div>
+                
+                <div class="hud-item-etiqueta">
+                  E. Cinética: <span id="hud-energia-trabajo" class="hud-valor-cyan">0.00 J</span>
+                </div>
+                <div class="hud-item-etiqueta">
+                  Trab. Fricción: <span id="hud-friccion-trabajo" class="hud-valor-emerald">0.00 J</span>
+                </div>
+                <div class="hud-item-etiqueta">
+                  Velocidad: <span id="hud-velocidad-trabajo" class="hud-valor-amber">0.00 m/s</span>
+                </div>
+              </div>
+
+              <div class="canvas-envoltura">
+                <canvas id="trabajoCanvas" width="500" height="200" class="canvas-simulacion"></canvas>
+              </div>
+            </div>
+          </div>
+          <div class="tarjeta-multimedia">
+            <h3 class="titulo-multimedia">Simulación: Montaña Rusa y Conservación de la Energía</h3>
+            <p class="tarjeta-texto mb-4">
+              Observa cómo se transforma la energía. En el punto más alto, la Energía Potencial es máxima. Al descender, se transforma en Energía Cinética (velocidad). La Energía Mecánica Total se mantiene constante.
+            </p>
+            
+            <div class="controles-interactivos">
+              <label class="etiqueta-control">Altura Inicial (h):</label>
+              <input type="range" id="slider-altura" min="0.5" max="2.5" step="0.1" value="2.0" class="slider-control">
+              <span id="display-altura" class="display-control">2.0 m</span>
+              <button id="btn-soltar" class="btn-simulacion">
+                Soltar Carrito
+              </button>
+            </div>
+
+            <div class="contenedor-simulacion-hud">
+              <div class="hud-barra-datos-grid">
+                
+                <div class="hud-item-etiqueta hud-item-divisor">
+                  <span class="text-slate-500 font-bold">TOTAL (Eme):</span> 
+                  <span id="hud-energia-total" class="text-white font-bold">0.00 J</span>
+                </div>
+                
+                <div class="hud-item-etiqueta">
+                  E. Potencial (U): <span id="hud-energia-potencial" class="hud-valor-purple">0.00 J</span>
+                </div>
+                <div class="hud-item-etiqueta">
+                  E. Cinética (K): <span id="hud-energia-cinetica-mr" class="hud-valor-cyan">0.00 J</span>
+                </div>
+                <div class="hud-item-etiqueta">
+                  Velocidad (v): <span id="hud-velocidad-mr" class="hud-valor-amber">0.00 m/s</span>
+                </div>
+              </div>
+
+              <div class="canvas-envoltura">
+                <canvas id="montanaCanvas" width="500" height="250" class="canvas-simulacion"></canvas>
+              </div>
+            </div>
+        </div>
+
+        <div class="tarjeta-multimedia">
+          <h3 class="titulo-multimedia">Simulación: Propulsión a Chorro y Masa Variable</h3>
+          <p class="tarjeta-texto mb-4">
+            Observa cómo la aceleración del cohete no es constante. Al expulsar gases (consumir combustible), su masa disminuye drásticamente, provocando que la aceleración se dispare de forma exponencial (hiperbólica) hacia el final de la ignición.
+          </p>
+          
+          <div class="controles-interactivos">
+            <label class="etiqueta-control">Carga de Combustible:</label>
+            <input type="range" id="slider-combustible" min="1000" max="5000" step="500" value="3000" class="slider-control">
+            <span id="display-combustible" class="display-control">3000kg</span>
+            <button id="btn-ignicion" class="btn-simulacion">
+              Ignición
+            </button>
+          </div>
+
+          <div class="contenedor-simulacion-hud">
+            <div class="hud-barra-datos-5">
+              <div class="hud-item-etiqueta">
+                Masa Total: <br><span id="hud-cohete-masa" class="hud-valor-emerald">0 kg</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                Tanque: <br><span id="hud-cohete-tanque" class="hud-valor-amber">100%</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                Empuje (Const): <br><span class="hud-valor-purple">25000 N</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                Aceleración: <br><span id="hud-cohete-acel" class="hud-valor-cyan">0.0 m/s²</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                Velocidad: <br><span id="hud-cohete-vel" class="text-white font-bold">0.0 m/s</span>
+              </div>
+            </div>
+
+            <div class="canvas-envoltura">
+              <canvas id="coheteCanvas" width="500" height="200" class="canvas-simulacion"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="tarjeta-multimedia">
+          <h3 class="titulo-multimedia">Simulación: Laboratorio de Choque Inelástico</h3>
+          <p class="tarjeta-texto mb-4">
+            Configura los parámetros del Bloque A (Proyectil) y el Bloque B (Objetivo en reposo). Al chocar, ambos se acoplan. El Momento Lineal Total del sistema se conserva idéntico, pero observa cuánta Energía Cinética se disipa en la deformación del impacto.
+          </p>
+          
+          <div class="controles-multiples">
+            
+            <div class="control-grupo">
+              <label class="etiqueta-control text-cyan-400">Masa Bloque A (kg):</label>
+              <div class="control-slider-fila">
+                <input type="range" id="slider-masa-a" min="10" max="100" step="10" value="20" class="slider-control">
+                <span id="display-masa-a" class="display-control text-cyan-400">20</span>
+              </div>
+            </div>
+
+            <div class="control-grupo">
+              <label class="etiqueta-control text-cyan-400">Velocidad A (m/s):</label>
+              <div class="control-slider-fila">
+                <input type="range" id="slider-vel-a" min="5" max="25" step="1" value="15" class="slider-control">
+                <span id="display-vel-a" class="display-control text-cyan-400">15</span>
+              </div>
+            </div>
+
+            <div class="control-grupo">
+              <label class="etiqueta-control text-amber-400">Masa Bloque B (kg):</label>
+              <div class="control-slider-fila">
+                <input type="range" id="slider-masa-b" min="10" max="200" step="10" value="50" class="slider-control">
+                <span id="display-masa-b" class="display-control text-amber-400">50</span>
+              </div>
+            </div>
+
+            <div>
+              <button id="btn-chocar" class="btn-simulacion w-full ml-0 h-10">
+                Simular Impacto
+              </button>
+            </div>
+
+          </div>
+
+          <div class="contenedor-simulacion-hud">
+            <div class="hud-barra-datos-grid">
+              
+              <div class="hud-item-etiqueta hud-item-divisor">
+                <span class="text-slate-500 font-bold">MOMENTO (P):</span> <br>
+                <span id="hud-choque-momento" class="text-white font-bold">0.0 kg·m/s</span>
+              </div>
+              
+              <div class="hud-item-etiqueta">
+                V. Final Acoplada: <br><span id="hud-choque-vf" class="hud-valor-cyan">0.00 m/s</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                K. Inicial (Total): <br><span id="hud-choque-ki" class="hud-valor-emerald">0.00 J</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                Energía Perdida (ΔK): <br><span id="hud-choque-kp" class="hud-valor-rose">0.00 J</span>
+              </div>
+            </div>
+
+            <div class="canvas-envoltura">
+              <canvas id="colisionCanvas" width="500" height="150" class="canvas-simulacion"></canvas>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="codigo-fisico" class="contenedor-main mt-16">
+      <h2 class="titulo-seccion">El Motor Físico: Código Algorítmico</h2>
+      <p class="text-slate-400 mb-8">
+        El verdadero valor de estas simulaciones no reside en los gráficos, sino en la traducción estricta de las leyes físicas a ciclos de procesamiento algorítmico (Delta Time). A continuación se exponen los fragmentos matemáticos clave de cada módulo.
+      </p>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+        <div class="tarjeta">
+          <h3 class="tarjeta-titulo">1. Conservación de la Energía (Montaña Rusa)</h3>
+          <p class="tarjeta-texto mb-3">En lugar de simular aceleraciones en la pendiente, se calcula la velocidad instantánea por sustracción de energía, garantizando que el sistema jamás cree ni destruya energía por errores de punto flotante.</p>
+<pre class="bg-slate-950 p-4 rounded-lg text-xs text-cyan-400 font-mono border border-slate-800 whitespace-pre-wrap break-words"><code>// Energía Mecánica Total (Constante)
+const energiaMecanicaTotal = masa * gravedad * hInicialMetros;
+
+// Potencial (U = m*g*h)
+let energiaPotencial = masa * gravedad * hActualMetros;
+    
+// Cinética (K = Em - U)
+const energiaCinetica = Math.max(0, energiaMecanicaTotal - energiaPotencial);
+
+// Despeje cinemático directo de la velocidad: v = sqrt(2K / m)
+velocidad = Math.sqrt((2 * energiaCinetica) / masa);</code></pre>
+        </div>
+
+        <div class="tarjeta">
+          <h3 class="tarjeta-titulo">2. Trabajo por Fricción Cinética</h3>
+          <p class="tarjeta-texto mb-3">La caja frena debido a una aceleración negativa constante calculada a partir del coeficiente de fricción (μ). El trabajo total (W) acumula la energía cinética robada al sistema frame a frame.</p>
+<pre class="bg-slate-950 p-4 rounded-lg text-xs text-cyan-400 font-mono border border-slate-800 whitespace-pre-wrap break-words"><code>// 1. Aceleración negativa por fricción: a = -(μ * m * g) / m
+const fuerzaFriccion = coeficienteFriccion * masa * gravedad; 
+const aceleracionFriccion = -(fuerzaFriccion / masa); 
+
+// 2. Integración Cinemática (Euler)
+velocidad += aceleracionFriccion * dt;
+posicionMetros += velocidad * dt;
+
+// 3. Trabajo de fricción: W = F * d * cos(180)
+let trabajoFriccion = -fuerzaFriccion * posicionMetros;</code></pre>
+        </div>
+
+        <div class="tarjeta">
+          <h3 class="tarjeta-titulo">3. Ley de Hooke (Movimiento Armónico)</h3>
+          <p class="tarjeta-texto mb-3">Representa la fuerza restauradora del resorte que siempre apunta hacia el centro. Se incluye un factor de amortiguamiento que disipa la energía cinética simulando la resistencia del aire y del acero.</p>
+<pre class="bg-slate-950 p-4 rounded-lg text-xs text-cyan-400 font-mono border border-slate-800 whitespace-pre-wrap break-words"><code>// LEY DE HOOKE: F_resorte = -k * x
+const fuerzaResorte = -elasticidad * elongacionActual;
+    
+// SEGUNDA LEY DE NEWTON: F = m * a => a = F / m
+const aceleracionY = fuerzaResorte / masa;
+    
+// Integración con Amortiguamiento
+velocidadY += aceleracionY;
+velocidadY *= amortiguamiento; // Disipador de energía
+cajaY += velocidadY;</code></pre>
+        </div>
+
+        <div class="tarjeta">
+          <h3 class="tarjeta-titulo">4. Fuerza Centrípeta y Derrape</h3>
+          <p class="tarjeta-texto mb-3">La simulación compara iterativamente la fuerza centrípeta requerida para mantener el radio curvo contra la adherencia máxima de las llantas. Si se rompe el umbral, el coche escapa en línea recta por inercia.</p>
+<pre class="bg-slate-950 p-4 rounded-lg text-xs text-cyan-400 font-mono border border-slate-800 whitespace-pre-wrap break-words"><code>// Cálculo de fuerza requerida: Fc = (m * v^2) / r
+const fuerzaCentripeta = (masa * Math.pow(velocidadCoche, 2)) / radio;
+
+// Evaluación de pérdida de adherencia
+if (fuerzaCentripeta > friccionMaxima) {
+  estaDerrapando = true;
+  // El vector tangente se "congela" y el auto sigue recto
+  vectorDerrapeX = -velocidadCoche * Math.sin(angulo);
+  vectorDerrapeY = velocidadCoche * Math.cos(angulo);
+}</code></pre>
+        </div>
+
+        <div class="tarjeta">
+          <h3 class="tarjeta-titulo">5. Movimiento Circular Uniforme (MCU)</h3>
+          <p class="tarjeta-texto mb-3">No se utilizan fuerzas en este módulo, sino geometría analítica pura. Se usan las funciones seno y coseno combinadas con la velocidad angular (ω) y el tiempo (t) para orbitar coordenadas paramétricas.</p>
+<pre class="bg-slate-950 p-4 rounded-lg text-xs text-cyan-400 font-mono border border-slate-800 whitespace-pre-wrap break-words"><code>// x(t) = cx + R * cos(w*t)
+// y(t) = cy + R * sin(w*t)
+const camX = centerX + r * Math.cos(w * t);
+const camY = centerY + r * Math.sin(w * t);
+
+// Incremento estricto por paso de tiempo
+t += 16; // 16 milisegundos por fotograma (~60 FPS)</code></pre>
+        </div>
+
+        <div class="tarjeta">
+          <h3 class="tarjeta-titulo">6. Partículas 3D y Aceleración Gravitatoria</h3>
+          <p class="tarjeta-texto mb-3">Procesamiento de arreglos nativos de GPU (BufferGeometry). A 400 partículas independientes se les aplica una alteración de velocidad en el eje Y constantemente para simular parábolas de caída libre.</p>
+<pre class="bg-slate-950 p-4 rounded-lg text-xs text-cyan-400 font-mono border border-slate-800 whitespace-pre-wrap break-words"><code>// Iteración por el array de datos de la tarjeta gráfica
+for (let i = 0; i < particleCount; i++) {
+  // EFECTO DE LA GRAVEDAD
+  velocities[i].y += gravedad; // Aceleración hacia abajo
+
+  // CINEMÁTICA: Posición = Posición inicial + (Velocidad * dt)
+  arrayPosiciones[i * 3]     += velocities[i].x; // X
+  arrayPosiciones[i * 3 + 1] += velocities[i].y; // Y
+  arrayPosiciones[i * 3 + 2] += velocities[i].z; // Z
+}</code></pre>
+        </div>
+
+        <div class="tarjeta">
+          <h3 class="tarjeta-titulo">7. Propulsión a Chorro (Masa Variable)</h3>
+          <p class="tarjeta-texto mb-3">La aceleración hiperbólica del cohete no está programada visualmente, surge de forma natural por la división dinámica en la Segunda Ley de Newton, donde la fuerza es constante pero la masa total se drena.</p>
+<pre class="bg-slate-950 p-4 rounded-lg text-xs text-cyan-400 font-mono border border-slate-800 whitespace-pre-wrap break-words"><code>// Consumo de combustible (Masa decreciente en el tiempo)
+masaCombustibleActual -= TASA_CONSUMO * dt;
+      
+// Segunda Ley de Newton Dinámica (a = F / m)
+const masaTotalActual = MASA_VACIA + masaCombustibleActual;
+aceleracion = FUERZA_EMPUJE / masaTotalActual;
+
+// Integración de velocidad (aumenta hiperbólicamente)
+velocidad += aceleracion * dt;</code></pre>
+        </div>
+
+        <div class="tarjeta">
+          <h3 class="tarjeta-titulo">8. Resolución Inelástica (Momento Lineal)</h3>
+          <p class="tarjeta-texto mb-3">En el frame exacto de la colisión geométrica, se aplica un cálculo algebraico directo para la conservación del momento y se unifican las velocidades, imitando la fusión perfecta de masas.</p>
+<pre class="bg-slate-950 p-4 rounded-lg text-xs text-cyan-400 font-mono border border-slate-800 whitespace-pre-wrap break-words"><code>// Intersección geométrica de cajas de colisión (Hitboxes)
+if (!chocado && (xA + sizeA) >= xB) {
+  chocado = true;
+  xA = xB - sizeA; // Evita el clipping o superposición gráfica
+        
+  // Conservación del Momento Lineal
+  // Vf = (m1*v1 + m2*v2) / (m1+m2)
+  const vFinal = ((mA * vA) + (mB * vB)) / (mA + mB);
+  
+  // Acoplamiento inelástico (ambos objetos comparten el vector)
+  velocidadActualA = vFinal;
+  velocidadActualB = vFinal;
+}</code></pre>
+        </div>
+
+      </div>
+    </section>
+    </main>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
