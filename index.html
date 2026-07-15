@@ -21,7 +21,7 @@
 
     <header id="inicio" class="header-principal">
       <h1 class="titulo-principal">Portafolio de Física 1</h1>
-      <p class="subtitulo-principal">Universidad Cenfotec • Cuatrimestre 2, 2026</p>
+      <p class="subtitulo-principal"> Daniel Quirós • Universidad Cenfotec • Cuatrimestre 2, 2026</p>
     </header>
 
     <main class="contenedor-main">
@@ -30,7 +30,7 @@
       <section id="bitacora" class="grid-tarjetas">
         
         <div class="tarjeta">
-          <span class="tarjeta-etiqueta">Semana 2 • Tema 1</span>
+          
           <h3 class="tarjeta-titulo">Movimiento en Tres Dimensiones</h3>
           <p class="tarjeta-texto">
             Es el desplazamiento de una partícula u objeto que ocurre de forma simultánea en los tres ejes del espacio (x, y, z). 
@@ -64,7 +64,7 @@
         </div>
 
         <div class="tarjeta">
-          <span class="tarjeta-etiqueta">Semana 2 • Tema 2</span>
+          
           <h3 class="tarjeta-titulo">Movimiento Circular Uniforme</h3>
           <p class="tarjeta-texto">
             Es el movimiento de un objeto que se desplaza describiendo una trayectoria circular con una rapidez constante.
@@ -99,7 +99,7 @@
         </div>
 
         <div class="tarjeta">
-          <span class="tarjeta-etiqueta">Semana 3 • Tema 3</span>
+        
           <h3 class="tarjeta-titulo">Fuerza Centrípeta</h3>
           <p class="tarjeta-texto">
             Es la fuerza neta que actúa sobre un objeto en movimiento curvilíneo, dirigida hacia el centro de curvatura o eje de rotación, la cual obliga al objeto a cambiar constantemente su trayectoria para seguir una curva.
@@ -130,7 +130,7 @@
         </div>
 
           <div class="tarjeta">
-            <span class="tarjeta-etiqueta">Semana 3 • Tema 4</span>
+          
             <h3 class="tarjeta-titulo">Fuerzas Elásticas (Ley de Hooke)</h3>
             <p class="tarjeta-texto">
               Es la fuerza de restitución que ejerce un material u objeto elástico al ser estirado o comprimido. Esta fuerza es directamente proporcional a la distancia de la deformación y actúa en la dirección opuesta al desplazamiento.
@@ -160,7 +160,7 @@
             </div>
           </div>
           <div class="tarjeta">
-            <span class="tarjeta-etiqueta">Semana 4 • Tema 5</span>
+        
             <h3 class="tarjeta-titulo">Trabajo y Energía Cinética</h3>
             <p class="tarjeta-texto">
               El trabajo (<code class="codigo-inline">W</code>) es la transferencia de energía mecánica mediante una fuerza aplicada a lo largo de un desplazamiento. Según el teorema trabajo-energía, el trabajo neto realizado sobre un objeto es exactamente igual al cambio en su energía cinética (<code class="codigo-inline">ΔK</code>).
@@ -191,7 +191,7 @@
           </div>
 
           <div class="tarjeta">
-            <span class="tarjeta-etiqueta">Semana 4 • Tema 6</span>
+          
             <h3 class="tarjeta-titulo">Conservación de la Energía Mecánica</h3>
             <p class="tarjeta-texto">
               En ausencia de fuerzas disipativas (como la fricción), la suma de la energía potencial (<code class="codigo-inline">U</code>) y cinética (<code class="codigo-inline">K</code>) permanece constante en un sistema cerrado (<code class="codigo-inline">Ei = Ef</code>).
@@ -221,7 +221,7 @@
             </div>
           </div>
           <div class="tarjeta">
-            <span class="tarjeta-etiqueta">Semana 5 • Tema 7</span>
+            
             <h3 class="tarjeta-titulo">Impulso y Masa Variable (Propulsión)</h3>
             <p class="tarjeta-texto">
               El Impulso es una magnitud vectorial que mide el efecto de una fuerza sobre un cuerpo en un intervalo de tiempo. En la propulsión a chorro, se genera mediante el principio de masa variable: un sistema expulsa continuamente parte de su propia masa hacia atrás, generando una fuerza de reacción (empuje) hacia adelante.
@@ -252,7 +252,7 @@
           </div>
 
         <div class="tarjeta">
-          <span class="tarjeta-etiqueta">Semana 5 • Tema 8</span>
+    
           <h3 class="tarjeta-titulo">Colisiones Inelásticas y Momentos</h3>
           <p class="tarjeta-texto">
             Una colisión inelástica es un impacto donde la energía cinética del sistema no se conserva (se disipa en deformación), aunque el momento lineal total permanece inalterado. En un choque perfectamente inelástico, los cuerpos se acoplan y se mueven juntos con una única velocidad final tras el impacto.
@@ -278,6 +278,129 @@
             <h4 class="tarjeta-subtitulo">Justificación</h4>
             <p class="tarjeta-texto">
               Utilizar este principio permite al software resolver impactos complejos instantáneamente mediante un cálculo directo en un solo ciclo de la CPU. Asegura que el choque transfiera la inercia de manera estrictamente proporcional a las masas involucradas, haciendo que los impactos se sientan estables sin sobrecargar el procesador.
+            </p>
+          </div>
+        </div>
+        <div class="tarjeta">
+          
+          <h3 class="tarjeta-titulo">Torque (Momento de Fuerza)</h3>
+          <p class="tarjeta-texto">
+            Es la medida de la capacidad de una fuerza para producir una rotación en un objeto alrededor de un eje o punto de apoyo. Su magnitud depende de la fuerza aplicada, la distancia desde el eje de rotación hasta el punto de aplicación (brazo de palanca) y el ángulo de aplicación.
+          </p>
+          
+          <code class="codigo-bloque">τ = r · F · sin(θ)  |  τ = I · α</code>
+          <hr class="linea-divisora">
+          
+          <h4 class="tarjeta-subtitulo">Aplicación en Software</h4>
+          <p class="tarjeta-texto-claro">
+            Desarrollo de motores físicos para videojuegos y simuladores mecánicos, específicamente en el cálculo de colisiones descentradas. Por ejemplo, al simular un vehículo que choca de lado contra un muro, o al programar el comportamiento de una puerta giratoria empujada por un personaje.
+          </p>
+          
+          <details class="acordeon-contenedor">
+            <summary class="acordeon-resumen">Concepto físico aplicado</summary>
+            <p class="mt-2 text-slate-300 text-sm">
+              La segunda ley de Newton aplicada a la rotación. Un torque neto produce una aceleración angular que es inversamente proporcional al momento de inercia del objeto.
+            </p>
+          </details>
+          <hr class="linea-divisora">
+          
+          <div class="caja-justificacion">
+            <h4 class="tarjeta-subtitulo">Justificación</h4>
+            <p class="tarjeta-texto">
+              Si un programador utilizara cinemática básica (rotar un objeto un número fijo de grados por fotograma), las reacciones físicas se verían robóticas y falsas. Al implementar la física del torque, el software calcula dinámicamente cómo la masa del objeto, su forma geométrica y el punto exacto del impacto afectan la rotación. Esto permite sistemas emergentes donde no hay que animar cada colisión a mano, sino que el motor algorítmico resuelve la rotación correcta en tiempo real.
+            </p>
+          </div>
+        </div>
+
+        <div class="tarjeta">
+          
+          <h3 class="tarjeta-titulo">Conservación del Momento Angular</h3>
+          <p class="tarjeta-texto">
+            Principio fundamental que establece que si el torque neto externo que actúa sobre un sistema es cero, el momento angular total del sistema se mantiene constante en el tiempo, sin importar los cambios internos en el sistema.
+          </p>
+          
+          <code class="codigo-bloque">L = I · ω  |  I₁ · ω₁ = I₂ · ω₂</code>
+          <hr class="linea-divisora">
+          
+          <h4 class="tarjeta-subtitulo">Aplicación en Software</h4>
+          <p class="tarjeta-texto-claro">
+            Animación procedimental de personajes 3D y simuladores espaciales. Un caso clásico es programar el modelo 3D de un patinador sobre hielo o un astronauta; cuando el modelo encoge sus brazos hacia el cuerpo, el software debe aumentar su velocidad de rotación de forma automática.
+          </p>
+          
+          <details class="acordeon-contenedor">
+            <summary class="acordeon-resumen">Concepto físico aplicado</summary>
+            <p class="mt-2 text-slate-300 text-sm">
+              Si la masa de un objeto en rotación se redistribuye acercándose al eje de giro, su momento de inercia disminuye. Para que el momento angular se conserve, su velocidad angular debe aumentar proporcionalmente.
+            </p>
+          </details>
+          <hr class="linea-divisora">
+          
+          <div class="caja-justificacion">
+            <h4 class="tarjeta-subtitulo">Justificación</h4>
+            <p class="tarjeta-texto">
+              "Hardcodear" (programar manualmente) los cambios de velocidad de rotación cada vez que un personaje cambia de postura es ineficiente y muy propenso a errores. En su lugar, al programar la ley de conservación matemática, el motor de física solo necesita monitorear el hitbox o el rigging del modelo para recalcular su momento de inercia en cada frame y deducir la velocidad exacta de giro, garantizando un realismo absoluto sin intervención manual del animador.
+            </p>
+          </div>
+        </div>
+
+        <div class="tarjeta">
+          
+          <h3 class="tarjeta-titulo">Satélites Artificiales (Gravitación Universal)</h3>
+          <p class="tarjeta-texto">
+            Son artefactos creados por el ser humano puestos en órbita alrededor de cuerpos celestes. Se mantienen en una trayectoria orbital continua debido a un equilibrio delicado entre su velocidad tangencial y la fuerza de gravedad que actúa como fuerza centrípeta.
+          </p>
+          
+          <code class="codigo-bloque">Fg = G · (m₁ · m₂) / r²  |  v = √(G · M / r)</code>
+          <hr class="linea-divisora">
+          
+          <h4 class="tarjeta-subtitulo">Aplicación en Software</h4>
+          <p class="tarjeta-texto-claro">
+            Desarrollo de software de telemetría, sistemas GPS y simuladores orbitales (como Kerbal Space Program). El software debe predecir la posición futura exacta de una constelación de satélites para triangular coordenadas en la Tierra o planificar ventanas de lanzamiento.
+          </p>
+          
+          <details class="acordeon-contenedor">
+            <summary class="acordeon-resumen">Concepto físico aplicado</summary>
+            <p class="mt-2 text-slate-300 text-sm">
+              Ley de Gravitación Universal de Newton combinada con dinámica circular. La atracción gravitatoria entre la Tierra y el satélite es lo que proporciona la fuerza centrípeta que curva la trayectoria del objeto, evitando que escape en línea recta.
+            </p>
+          </details>
+          <hr class="linea-divisora">
+          
+          <div class="caja-justificacion">
+            <h4 class="tarjeta-subtitulo">Justificación</h4>
+            <p class="tarjeta-texto">
+              Simular órbitas utilizando funciones trigonométricas simples (como un movimiento circular uniforme paramétrico) es insuficiente a escalas astronómicas, ya que las órbitas reales no son círculos perfectos y sufren perturbaciones. Programar el algoritmo basado en la ecuación de Gravitación Universal permite al software resolver trayectorias elípticas, maniobras de transferencia orbital y efectos de asistencia gravitatoria de forma matemáticamente exacta y dinámica.
+            </p>
+          </div>
+        </div>
+
+        <div class="tarjeta">
+    
+          <h3 class="tarjeta-titulo">Exploración Espacial (Misión Artemis - Ingeniería de Software)</h3>
+          <p class="tarjeta-texto">
+            El esfuerzo humano por explorar el espacio exterior. El programa Artemis de la NASA busca establecer una presencia humana sostenible en la Luna. Dado lo complejo del hardware actual (como el Space Launch System y la cápsula Orion), las misiones dependen críticamente de sistemas informáticos autónomos.
+          </p>
+          
+          <code class="codigo-bloque">Δv = ve · ln(m₀ / mf)</code>
+          <hr class="linea-divisora">
+          
+          <h4 class="tarjeta-subtitulo">Aplicación en Software</h4>
+          <p class="tarjeta-texto-claro">
+            Desarrollo de Software Crítico de Vuelo (Flight Control Software). Esto incluye sistemas de guía y navegación autónoma a bordo que procesan telemetría en tiempo real para ejecutar la "Inyección Translunar" (TLI) y las secuencias de acoplamiento automático en la órbita lunar.
+          </p>
+          
+          <details class="acordeon-contenedor">
+            <summary class="acordeon-resumen">Concepto físico aplicado</summary>
+            <p class="mt-2 text-slate-300 text-sm">
+              Optimización de requerimientos de Delta-V (cambio de velocidad) y sistemas de control de retroalimentación (PID) para modificar vectores de empuje basados en la conservación del momento (propulsión a chorro).
+            </p>
+          </details>
+          <hr class="linea-divisora">
+          
+          <div class="caja-justificacion">
+            <h4 class="tarjeta-subtitulo">Justificación</h4>
+            <p class="tarjeta-texto">
+              Durante las misiones Apolo (años 60), los astronautas debían pilotar manualmente en ciertos tramos y dependían de cálculos enviados por radio desde Houston. Hoy, los retrasos en las comunicaciones y la necesidad de acoplar módulos de forma milimétrica hacen inviable el control manual mediante joysticks. La ingeniería de software moderna sustituye el pilotaje manual con algoritmos predictivos a bordo (Edge Computing) que resuelven ecuaciones de física miles de veces por segundo, ajustando válvulas de propulsión de manera autónoma. Esto es indispensable para garantizar el éxito y la seguridad de las tripulaciones de Artemis.
             </p>
           </div>
         </div>
@@ -538,6 +661,162 @@
             </div>
           </div>
         </div>
+        <!-- Simulación 9: Torque -->
+        <div class="tarjeta-multimedia">
+          <h3 class="titulo-multimedia">Simulación: Aplicación de Torque en Brazo de Palanca</h3>
+          <p class="tarjeta-texto mb-4">
+            Modifica las variables para ver cómo el Ángulo y el Brazo de Palanca afectan el Torque final. Observa que el torque es máximo cuando la fuerza es perpendicular (90°).
+          </p>
+          
+          <div class="controles-multiples">
+            <div class="control-grupo">
+              <label class="etiqueta-control text-emerald-400">Fuerza (N):</label>
+              <div class="control-slider-fila">
+                <input type="range" id="slider-torque-fuerza" min="10" max="100" step="5" value="50" class="slider-control">
+                <span id="display-torque-fuerza" class="display-control text-emerald-400">50</span>
+              </div>
+            </div>
+
+            <div class="control-grupo">
+              <label class="etiqueta-control text-cyan-400">Brazo Palanca (m):</label>
+              <div class="control-slider-fila">
+                <input type="range" id="slider-torque-distancia" min="1" max="10" step="1" value="5" class="slider-control">
+                <span id="display-torque-distancia" class="display-control text-cyan-400">5</span>
+              </div>
+            </div>
+
+            <div class="control-grupo">
+              <label class="etiqueta-control text-amber-400">Ángulo (°):</label>
+              <div class="control-slider-fila">
+                <input type="range" id="slider-torque-angulo" min="0" max="180" step="5" value="90" class="slider-control">
+                <span id="display-torque-angulo" class="display-control text-amber-400">90</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contenedor-simulacion-hud">
+            <div class="hud-barra-datos-grid">
+              <div class="hud-item-etiqueta hud-item-divisor">
+                <span class="text-slate-500 font-bold">TORQUE (τ):</span> <br>
+                <span id="hud-torque-total" class="text-white font-bold">250.0 N·m</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                Inercia (I): <br><span id="hud-torque-inercia" class="hud-valor-purple">0.0 kg·m²</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                Acel. Angular (α): <br><span id="hud-torque-aceleracion" class="hud-valor-rose">0.0 rad/s²</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                Fuerza Útil: <br><span id="hud-torque-util" class="hud-valor-cyan">0.0 N</span>
+              </div>
+            </div>
+            <div class="canvas-envoltura">
+              <canvas id="torqueCanvas" width="500" height="250" class="canvas-simulacion"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- Simulación 10: Conservación Momento Angular -->
+        <div class="tarjeta-multimedia">
+          <h3 class="titulo-multimedia">Simulación: Conservación del Momento Angular</h3>
+          <p class="tarjeta-texto mb-4">
+            Al acercar las masas al centro de rotación, el Momento de Inercia disminuye. Para que el sistema conserve su momento angular total, la velocidad de rotación aumenta de forma inversamente proporcional.
+          </p>
+          
+          <div class="controles-interactivos">
+            <label class="etiqueta-control">Radio de Masas (m):</label>
+            <input type="range" id="slider-angular-radio" min="1" max="5" step="0.5" value="5" class="slider-control">
+            <span id="display-angular-radio" class="display-control">5.0 m</span>
+          </div>
+
+          <div class="contenedor-simulacion-hud">
+            <div class="hud-barra-datos">
+              <div class="hud-item-etiqueta">
+                Momento Inercia (I): <br><span id="hud-angular-inercia" class="hud-valor-cyan">0.0 kg·m²</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                Velocidad (ω): <br><span id="hud-angular-velocidad" class="hud-valor-emerald">0.0 rad/s</span>
+              </div>
+              <div class="hud-item-etiqueta hud-item-divisor">
+                Momento Total (L): <br><span id="hud-angular-momento" class="text-white font-bold">0.0 kg·m²/s</span>
+              </div>
+            </div>
+            <div class="canvas-envoltura">
+              <canvas id="momentoAngularCanvas" width="500" height="300" class="canvas-simulacion"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- Simulación 11: Satélites Artificiales -->
+        <div class="tarjeta-multimedia">
+          <h3 class="titulo-multimedia">Simulación: Órbita de un Satélite</h3>
+          <p class="tarjeta-texto mb-4">
+            Ajusta la altitud del satélite. A mayor altitud, la fuerza gravitatoria decrece al cuadrado de la distancia, lo que significa que el satélite necesita una menor velocidad orbital para mantenerse sin caer a la Tierra.
+          </p>
+          
+          <div class="controles-interactivos">
+            <label class="etiqueta-control">Altitud Orbital (km):</label>
+            <input type="range" id="slider-satelite-altitud" min="400" max="35000" step="500" value="400" class="slider-control">
+            <span id="display-satelite-altitud" class="display-control">400 km</span>
+          </div>
+
+          <div class="contenedor-simulacion-hud">
+            <div class="hud-barra-datos-grid">
+              <div class="hud-item-etiqueta">
+                Radio Total (r): <br><span id="hud-satelite-radio" class="hud-valor-cyan">0.0 km</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                Gravedad Terrestre: <br><span id="hud-satelite-gravedad" class="hud-valor-rose">0.0 m/s²</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                Fuerza (Fg): <br><span id="hud-satelite-fuerza" class="hud-valor-purple">0.0 N</span>
+              </div>
+              <div class="hud-item-etiqueta hud-item-divisor">
+                Vel. Orbital (v): <br><span id="hud-satelite-velocidad" class="text-white font-bold">0.0 km/s</span>
+              </div>
+            </div>
+            <div class="canvas-envoltura">
+              <canvas id="sateliteCanvas" width="500" height="400" class="canvas-simulacion"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- Simulación 12: Misión Artemis (Delta V) -->
+        <div class="tarjeta-multimedia">
+          <h3 class="titulo-multimedia">Simulación: Inyección Translunar (Cálculo de Delta-V)</h3>
+          <p class="tarjeta-texto mb-4">
+            Define la cantidad de propulsante que consumirá el motor principal. Observa cómo la ecuación de Tsiolkovski calcula matemáticamente el cambio de velocidad (Δv) necesario para escapar de la órbita terrestre.
+          </p>
+          
+          <div class="controles-interactivos">
+            <label class="etiqueta-control">Consumo Propulsante (kg):</label>
+            <input type="range" id="slider-artemis-combustible" min="1000" max="15000" step="1000" value="5000" class="slider-control">
+            <span id="display-artemis-combustible" class="display-control">5000 kg</span>
+            <button id="btn-artemis-burn" class="btn-simulacion bg-rose-600 hover:bg-rose-500 border-rose-800">
+              Ignición TLI
+            </button>
+          </div>
+
+          <div class="contenedor-simulacion-hud">
+            <div class="hud-barra-datos-grid">
+              <div class="hud-item-etiqueta">
+                Masa Inicial (m₀): <br><span id="hud-artemis-m0" class="hud-valor-cyan">25000 kg</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                Masa Final (mf): <br><span id="hud-artemis-mf" class="hud-valor-emerald">20000 kg</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                Velocidad Eje (ve): <br><span class="hud-valor-amber">4.4 km/s</span>
+              </div>
+              <div class="hud-item-etiqueta hud-item-divisor">
+                Presupuesto Δv: <br><span id="hud-artemis-deltav" class="text-white font-bold">0.00 km/s</span>
+              </div>
+            </div>
+            <div class="canvas-envoltura">
+              <canvas id="artemisCanvas" width="500" height="250" class="canvas-simulacion"></canvas>
+            </div>
+          </div>
+        </div>
       </section>
       <section id="codigo-fisico" class="contenedor-main mt-16">
       <h2 class="titulo-seccion">El Motor Físico: Código Algorítmico</h2>
@@ -547,6 +826,7 @@
 
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
 
+        <!-- 1. Conservación de la Energía -->
         <div class="tarjeta">
           <h3 class="tarjeta-titulo">1. Conservación de la Energía (Montaña Rusa)</h3>
           <p class="tarjeta-texto mb-3">En lugar de simular aceleraciones en la pendiente, se calcula la velocidad instantánea por sustracción de energía, garantizando que el sistema jamás cree ni destruya energía por errores de punto flotante.</p>
@@ -563,6 +843,7 @@ const energiaCinetica = Math.max(0, energiaMecanicaTotal - energiaPotencial);
 velocidad = Math.sqrt((2 * energiaCinetica) / masa);</code></pre>
         </div>
 
+        <!-- 2. Trabajo por Fricción Cinética -->
         <div class="tarjeta">
           <h3 class="tarjeta-titulo">2. Trabajo por Fricción Cinética</h3>
           <p class="tarjeta-texto mb-3">La caja frena debido a una aceleración negativa constante calculada a partir del coeficiente de fricción (μ). El trabajo total (W) acumula la energía cinética robada al sistema frame a frame.</p>
@@ -578,6 +859,7 @@ posicionMetros += velocidad * dt;
 let trabajoFriccion = -fuerzaFriccion * posicionMetros;</code></pre>
         </div>
 
+        <!-- 3. Ley de Hooke -->
         <div class="tarjeta">
           <h3 class="tarjeta-titulo">3. Ley de Hooke (Movimiento Armónico)</h3>
           <p class="tarjeta-texto mb-3">Representa la fuerza restauradora del resorte que siempre apunta hacia el centro. Se incluye un factor de amortiguamiento que disipa la energía cinética simulando la resistencia del aire y del acero.</p>
@@ -593,6 +875,7 @@ velocidadY *= amortiguamiento; // Disipador de energía
 cajaY += velocidadY;</code></pre>
         </div>
 
+        <!-- 4. Fuerza Centrípeta y Derrape -->
         <div class="tarjeta">
           <h3 class="tarjeta-titulo">4. Fuerza Centrípeta y Derrape</h3>
           <p class="tarjeta-texto mb-3">La simulación compara iterativamente la fuerza centrípeta requerida para mantener el radio curvo contra la adherencia máxima de las llantas. Si se rompe el umbral, el coche escapa en línea recta por inercia.</p>
@@ -608,6 +891,7 @@ if (fuerzaCentripeta > friccionMaxima) {
 }</code></pre>
         </div>
 
+        <!-- 5. Movimiento Circular Uniforme -->
         <div class="tarjeta">
           <h3 class="tarjeta-titulo">5. Movimiento Circular Uniforme (MCU)</h3>
           <p class="tarjeta-texto mb-3">No se utilizan fuerzas en este módulo, sino geometría analítica pura. Se usan las funciones seno y coseno combinadas con la velocidad angular (ω) y el tiempo (t) para orbitar coordenadas paramétricas.</p>
@@ -620,11 +904,12 @@ const camY = centerY + r * Math.sin(w * t);
 t += 16; // 16 milisegundos por fotograma (~60 FPS)</code></pre>
         </div>
 
+        <!-- 6. Partículas 3D y Aceleración Gravitatoria -->
         <div class="tarjeta">
           <h3 class="tarjeta-titulo">6. Partículas 3D y Aceleración Gravitatoria</h3>
           <p class="tarjeta-texto mb-3">Procesamiento de arreglos nativos de GPU (BufferGeometry). A 400 partículas independientes se les aplica una alteración de velocidad en el eje Y constantemente para simular parábolas de caída libre.</p>
 <pre class="bg-slate-950 p-4 rounded-lg text-xs text-cyan-400 font-mono border border-slate-800 whitespace-pre-wrap break-words"><code>// Iteración por el array de datos de la tarjeta gráfica
-for (let i = 0; i < particleCount; i++) {
+for (let i = 0; i &lt; particleCount; i++) {
   // EFECTO DE LA GRAVEDAD
   velocities[i].y += gravedad; // Aceleración hacia abajo
 
@@ -635,6 +920,7 @@ for (let i = 0; i < particleCount; i++) {
 }</code></pre>
         </div>
 
+        <!-- 7. Propulsión a Chorro -->
         <div class="tarjeta">
           <h3 class="tarjeta-titulo">7. Propulsión a Chorro (Masa Variable)</h3>
           <p class="tarjeta-texto mb-3">La aceleración hiperbólica del cohete no está programada visualmente, surge de forma natural por la división dinámica en la Segunda Ley de Newton, donde la fuerza es constante pero la masa total se drena.</p>
@@ -649,6 +935,7 @@ aceleracion = FUERZA_EMPUJE / masaTotalActual;
 velocidad += aceleracion * dt;</code></pre>
         </div>
 
+        <!-- 8. Resolución Inelástica -->
         <div class="tarjeta">
           <h3 class="tarjeta-titulo">8. Resolución Inelástica (Momento Lineal)</h3>
           <p class="tarjeta-texto mb-3">En el frame exacto de la colisión geométrica, se aplica un cálculo algebraico directo para la conservación del momento y se unifican las velocidades, imitando la fusión perfecta de masas.</p>
@@ -665,6 +952,64 @@ if (!chocado && (xA + sizeA) >= xB) {
   velocidadActualA = vFinal;
   velocidadActualB = vFinal;
 }</code></pre>
+        </div>
+
+        <!-- 9. Torque y Aceleración Angular -->
+        <div class="tarjeta">
+          <h3 class="tarjeta-titulo">9. Torque y Aceleración Angular</h3>
+          <p class="tarjeta-texto mb-3">Calcula el torque neto multiplicando la fuerza perpendicular por el brazo de palanca. La aceleración angular se obtiene aplicando la segunda ley de Newton para la rotación ($\alpha = \frac{\tau}{I}$).</p>
+<pre class="bg-slate-950 p-4 rounded-lg text-xs text-cyan-400 font-mono border border-slate-800 whitespace-pre-wrap break-words"><code>// Fuerza útil perpendicular: F_perp = F * sin(θ)
+const fuerzaUtil = F * Math.sin(thetaRad);
+
+// Torque: τ = r * F_perp
+const torque = r * fuerzaUtil;
+
+// Segunda Ley de Newton rotacional: α = τ / I
+const aceleracionAngular = torque / inercia;</code></pre>
+        </div>
+
+        <!-- 10. Conservación del Momento Angular -->
+        <div class="tarjeta">
+          <h3 class="tarjeta-titulo">10. Conservación del Momento Angular</h3>
+          <p class="tarjeta-texto mb-3">Demuestra que, al no existir torques externos, el momento angular total del sistema ($L$) permanece constante. Al variar el radio, la inercia cambia y la velocidad angular se autoajusta algorítmicamente.</p>
+<pre class="bg-slate-950 p-4 rounded-lg text-xs text-cyan-400 font-mono border border-slate-800 whitespace-pre-wrap break-words"><code>// Momento de inercia de las masas: I = m * r²
+const inercia = masaObjeto * Math.pow(radio, 2);
+
+// Conservación del Momento: ω = L_total / I
+const omega = momentoAngularTotal / inercia;
+
+// Integración de la rotación en el tiempo
+anguloRotacion += omega * dt;</code></pre>
+        </div>
+
+        <!-- 11. Gravedad y Dinámica Orbital -->
+        <div class="tarjeta">
+          <h3 class="tarjeta-titulo">11. Gravedad y Dinámica Orbital</h3>
+          <p class="tarjeta-texto mb-3">La gravedad actúa como fuerza centrípeta. Al modelar la Ley de Gravitación Universal, el sistema despeja la velocidad requerida para mantener una órbita circular estable en función de la altitud actual.</p>
+<pre class="bg-slate-950 p-4 rounded-lg text-xs text-cyan-400 font-mono border border-slate-800 whitespace-pre-wrap break-words"><code>// Radio orbital total: Centro de la Tierra + Altitud
+const radioOrbital = radioTierra + altitud;
+
+// Gravedad local (Campo): g = GM / r²
+const gravedadLocal = (muTierra / Math.pow(radioOrbital, 2));
+
+// Velocidad orbital (F_centrípeta = F_gravedad)
+// v = sqrt(GM / r)
+const velocidadOrbital = Math.sqrt(muTierra / radioOrbital);</code></pre>
+        </div>
+
+        <!-- 12. Artemis (Tsiolkovski) -->
+        <div class="tarjeta">
+          <h3 class="tarjeta-titulo">12. Inyección Translunar (Ecuación del Cohete)</h3>
+          <p class="tarjeta-texto mb-3">Aplica la Ecuación del Cohete de Tsiolkovski. El cálculo del delta-v ($\Delta v$) se resuelve logarítmicamente evaluando la proporción entre la masa inicial y la masa final tras quemar el propulsante en tiempo real.</p>
+<pre class="bg-slate-950 p-4 rounded-lg text-xs text-cyan-400 font-mono border border-slate-800 whitespace-pre-wrap break-words"><code>// Consumo dinámico de masa en el tiempo
+currentMass -= burnRate * dt;
+
+// Ecuación de Tsiolkovski: Δv = ve * ln(m0 / mf)
+const proporcionMasa = masaInicial / currentMass;
+deltaVTotal = velocidadEscape * Math.log(proporcionMasa);
+            
+// Detener ignición al alcanzar masa objetivo
+if (currentMass <= targetMass) isBurning = false;</code></pre>
         </div>
 
       </div>

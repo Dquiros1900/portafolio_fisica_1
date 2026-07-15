@@ -9,6 +9,10 @@ import {iniciarSimulacionTrabajo} from './simulaciones/trabajoEnergia.js';
 import {iniciarSimulacionMontanaRusa} from './simulaciones/montañaRusa.js';
 import {iniciarSimulacionPropulsion} from './simulaciones/propulsion.js';
 import {iniciarSimulacionColision} from './simulaciones/colisiones.js';
+import {iniciarSimulacionTorque} from './simulaciones/torque.js';
+import {iniciarSimulacionMomentoAngular} from './simulaciones/momentoAngular.js';
+import {iniciarSimulacionSatelite} from './simulaciones/satelite.js';
+import {iniciarSimulacionArtemis} from './simulaciones/artemis.js';
 
 // 2. Esperar a que el DOM esté completamente cargado antes de inyectar nada
 document.addEventListener('DOMContentLoaded', () => {
@@ -23,6 +27,9 @@ document.addEventListener('DOMContentLoaded', () => {
   iniciarSimulacionTrabajo();
   iniciarSimulacionMontanaRusa();
   iniciarSimulacionPropulsion();
-  iniciarSimulacionColision()
-
+  iniciarSimulacionColision();
+  iniciarSimulacionTorque();
+  iniciarSimulacionMomentoAngular();
+  iniciarSimulacionSatelite();
+  iniciarSimulacionArtemis();
 });
