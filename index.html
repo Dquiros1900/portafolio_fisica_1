@@ -404,6 +404,191 @@
             </p>
           </div>
         </div>
+        <!-- 13. Movimiento Armónico Simple Amortiguado -->
+        <div class="tarjeta">
+          <h3 class="tarjeta-titulo">Movimiento Armónico Simple Amortiguado (MAS Amortiguado)</h3>
+          <p class="tarjeta-texto">
+            Es un movimiento oscilatorio alrededor de una posición de equilibrio en el cual la amplitud decrece progresivamente con el tiempo debido a la presencia de fuerzas disipativas (como la fricción mecánica o la viscosidad de un fluido), las cuales actúan en dirección opuesta a la velocidad del sistema[cite: 4].
+          </p>
+          
+          <code class="codigo-bloque">F = -k·x - b·v  |  x(t) = A·e^(-γ·t)·cos(ω'·t + φ)</code>
+          <hr class="linea-divisora">
+          
+          <h4 class="tarjeta-subtitulo">Aplicación en Software</h4>
+          <p class="tarjeta-texto-claro">
+            Animación y comportamiento físico de ventanas emergentes (modales) y elementos de interfaces de usuario avanzadas (UI/UX), así como la simulación de suspensiones y amortiguadores en videojuegos de automovilismo (Spring-Damper Systems)[cite: 4].
+          </p>
+          
+          <details class="acordeon-contenedor">
+            <summary class="acordeon-resumen">Concepto físico aplicado</summary>
+            <p class="mt-2 text-slate-300 text-sm">
+              En cada fotograma, el algoritmo evalúa dos fuerzas combinadas: una fuerza elástica de restitución proporcional a la distancia del elemento respecto a su destino final (-k·x) y una fuerza de amortiguamiento que frena el movimiento en proporción a su velocidad actual (-b·v)[cite: 4]. Esto genera un rebote natural que converge de manera armónica hacia el estado de reposo[cite: 4].
+            </p>
+          </details>
+          <hr class="linea-divisora">
+          
+          <div class="caja-justificacion">
+            <h4 class="tarjeta-subtitulo">Justificación</h4>
+            <p class="tarjeta-texto">
+              Las curvas de interpolación estáticas tradicionales (como las transiciones CSS ease-out o curvas de Bézier) generan animaciones precalculadas y rígidas que no pueden reaccionar dinámicamente[cite: 4]. Si un usuario arrastra o interrumpe un modal mientras se abre, el modelo amortiguado recalcula la trayectoria desde su velocidad actual en el espacio, garantizando una respuesta kinésica ininterrumpida que no se puede lograr con animaciones temporales programadas a mano[cite: 4].
+            </p>
+          </div>
+        </div>
+
+        <!-- 14. Péndulo de Torsión -->
+        <div class="tarjeta">
+          <h3 class="tarjeta-titulo">Péndulo de Torsión</h3>
+          <p class="tarjeta-texto">
+            Es un sistema oscilatorio compuesto por un cuerpo rígido suspendido por un alambre o fibra elástica que gira alrededor de su eje de torsión[cite: 4]. Al rotar el cuerpo, el alambre se retuerce y ejerce un torque de restitución directamente proporcional al ángulo de torsión angular[cite: 4].
+          </p>
+          
+          <code class="codigo-bloque">τ = -κ · θ  |  T = 2π · √(I / κ)</code>
+          <hr class="linea-divisora">
+          
+          <h4 class="tarjeta-subtitulo">Aplicación en Software</h4>
+          <p class="tarjeta-texto-claro">
+            Simulación del mecanismo de escape (espiral de volante) en software de relojería digital de alta precisión y programación de la resistencia cinemática de volantes o palancas de control en simuladores industriales o videojuegos (Force Feedback en volantes de conducción)[cite: 4].
+          </p>
+          
+          <details class="acordeon-contenedor">
+            <summary class="acordeon-resumen">Concepto físico aplicado</summary>
+            <p class="mt-2 text-slate-300 text-sm">
+              El motor físico calcula la aceleración angular instantánea del objeto (α = τ / I) aplicando un momento de fuerza restaurador en dirección opuesta al desplazamiento angular (θ), donde κ representa la constante elástica de torsión del eje virtual[cite: 4].
+            </p>
+          </details>
+          <hr class="linea-divisora">
+          
+          <div class="caja-justificacion">
+            <h4 class="tarjeta-subtitulo">Justificación</h4>
+            <p class="tarjeta-texto">
+              Programar rotaciones elásticas restando un número fijo de grados por fotograma hasta regresar a cero elimina la percepción de masa e inercia[cite: 4]. Modelar el péndulo de torsión asegura que el periodo de oscilación sea constante e independiente de la amplitud del giro, permitiendo que el hardware de simulación física reaccione exactamente igual que una barra de torsión real ante giros bruscos o suaves[cite: 4].
+            </p>
+          </div>
+        </div>
+
+        <!-- 15. Ondas Estacionarias en Instrumentos Musicales -->
+        <div class="tarjeta">
+          <h3 class="tarjeta-titulo">Ondas Estacionarias en Instrumentos Musicales</h3>
+          <p class="tarjeta-texto">
+            Es un patrón de interferencia generado por la superposición de dos ondas progresivas de idéntica frecuencia y amplitud que viajan en direcciones opuestas en un medio confinado (como una cuerda tensa o un tubo de aire)[cite: 4]. Este fenómeno crea puntos estáticos de vibración nula (nodos) y puntos de oscilación máxima (antinodos)[cite: 4].
+          </p>
+          
+          <code class="codigo-bloque">f_n = (n · v) / (2 · L)  |  v = √(T / μ)</code>
+          <hr class="linea-divisora">
+          
+          <h4 class="tarjeta-subtitulo">Aplicación en Software</h4>
+          <p class="tarjeta-texto-claro">
+            Síntesis digital de audio por modelado físico (Physical Modeling Synthesis) en software de producción musical (DAWs) y en motores artísticos para videojuegos, permitiendo generar sonidos procedimentales de guitarras, arpas, violines o pianos[cite: 4].
+          </p>
+          
+          <details class="acordeon-contenedor">
+            <summary class="acordeon-resumen">Concepto físico aplicado</summary>
+            <p class="mt-2 text-slate-300 text-sm">
+              En lugar de reproducir un archivo de audio grabado (sample), el software calcula la ecuación de onda y sus modos normales de vibración (n = 1, 2, 3...) en tiempo real mediante algoritmos de líneas de retardo (como el método Karplus-Strong), tomando como variables de entrada la longitud (L), la tensión (T) y la densidad lineal (μ) de una cuerda matemática[cite: 4].
+            </p>
+          </details>
+          <hr class="linea-divisora">
+          
+          <div class="caja-justificacion">
+            <h4 class="tarjeta-subtitulo">Justificación</h4>
+            <p class="tarjeta-texto">
+              Las bibliotecas de audio basadas en samples exigen grandes volúmenes de memoria y ofrecen una expresividad estática, pues una nota siempre suena idéntica[cite: 4]. Calcular ondas estacionarias procedimentalmente reduce el consumo de almacenamiento a kilobytes y genera timbres dinámicos y orgánicos según en qué posición exacta del mástil el usuario pulse o rasgue la cuerda digital[cite: 4].
+            </p>
+          </div>
+        </div>
+
+        <!-- 16. Presión sobre las Paredes de un Contenedor -->
+        <div class="tarjeta">
+          <h3 class="tarjeta-titulo">Presión sobre las Paredes de un Contenedor (Hidrostática)</h3>
+          <p class="tarjeta-texto">
+            La presión ejercida por un fluido en reposo sobre las paredes del contenedor que lo encierra aumenta de manera lineal con respecto a la profundidad, producto del peso de la columna de líquido superior[cite: 4]. La fuerza resultante actúa siempre perpendicular a la superficie del contenedor[cite: 4].
+          </p>
+          
+          <code class="codigo-bloque">P = P₀ + ρ · g · h  |  F = P_promedio · A</code>
+          <hr class="linea-divisora">
+          
+          <h4 class="tarjeta-subtitulo">Aplicación en Software</h4>
+          <p class="tarjeta-texto-claro">
+            Simulación de destrucción estructural en videojuegos de gestión civil y desastres (como represas, diques o tanques industriales en títulos estilo Cities: Skylines) o herramientas de diseño estructural de ingeniería por Elementos Finitos (FEA)[cite: 4].
+          </p>
+          
+          <details class="acordeon-contenedor">
+            <summary class="acordeon-resumen">Concepto físico aplicado</summary>
+            <p class="mt-2 text-slate-300 text-sm">
+              El motor subdivide la geometría del muro en una malla poligonal y calcula la presión hidrostática en la coordenada Y (profundidad h) de cada vértice[cite: 4]. Con estos datos, genera vectores de fuerza perpendiculares al plano del muro que se intensifican al descender hacia la base del contenedor[cite: 4].
+            </p>
+          </details>
+          <hr class="linea-divisora">
+          
+          <div class="caja-justificacion">
+            <h4 class="tarjeta-subtitulo">Justificación</h4>
+            <p class="tarjeta-texto">
+              Programar la ruptura de una represa mediante una barra de salud abstracta (HP = 0) o con animaciones pre-cortadas resulta falso ante interacciones imprevistas[cite: 4]. Calcular la presión hidrostática permite que el modelo físico ceda en su zona de mayor esfuerzo de corte (la base del dique), generando grietas, deformaciones y colapsos realistas que responden exactamente al nivel actual y a la densidad de agua acumulada[cite: 4].
+            </p>
+          </div>
+        </div>
+
+        <!-- 17. Relación entre Presión y Velocidad de un Fluido -->
+        <div class="tarjeta">
+          <h3 class="tarjeta-titulo">Relación entre Presión y Velocidad de un Fluido (Bernoulli y Efecto Magnus)</h3>
+          <p class="tarjeta-texto">
+            El Principio de Bernoulli establece que un incremento en la velocidad del flujo de un fluido ocurre simultáneamente con una disminución en su presión estática[cite: 4]. Cuando una esfera rotatoria viaja por el aire, altera la velocidad del flujo en sus caras opuestas, provocando un diferencial de presión que desvía su trayectoria (Efecto Magnus)[cite: 4].
+          </p>
+          
+          <code class="codigo-bloque">P + ½·ρ·v² + ρ·g·h = constante  |  F_M = ½ · C_L · ρ · A · v²</code>
+          <hr class="linea-divisora">
+          
+          <h4 class="tarjeta-subtitulo">Aplicación en Software</h4>
+          <p class="tarjeta-texto-claro">
+            Simulación aerodinámica de balones con efecto de curva en videojuegos deportivos (fútbol, tenis, ping-pong o golf) y motores de sustentación aerodinámica en simuladores de vuelo y conducción automovilística[cite: 4].
+          </p>
+          
+          <details class="acordeon-contenedor">
+            <summary class="acordeon-resumen">Concepto físico aplicado</summary>
+            <p class="mt-2 text-slate-300 text-sm">
+              El motor evalúa el vector de velocidad del proyectil en el aire junto con su vector de rotación angular (spin)[cite: 4]. Aplica la diferencia de presiones derivada de Bernoulli entre los costados del balón y genera una fuerza perpendicular a su trayectoria, desviando la curva en el aire de forma continua durante el vuelo[cite: 4].
+            </p>
+          </details>
+          <hr class="linea-divisora">
+          
+          <div class="caja-justificacion">
+            <h4 class="tarjeta-subtitulo">Justificación</h4>
+            <p class="tarjeta-texto">
+              El uso de arcos parabólicos o curvas preestablecidas por script hace que las mecánicas deportivas o de vuelo carezcan de profundidad técnica y se vuelvan predecibles[cite: 4]. Implementar Bernoulli y Magnus permite que la trayectoria del balón cambie interactivamente según el viento reinante, el desgaste físico de la bola y la rotación milimétrica impartida por el golpe del jugador[cite: 4].
+            </p>
+          </div>
+        </div>
+
+        <!-- 18. Cavitación y Golpe de Ariete en Tuberías -->
+        <div class="tarjeta">
+          <h3 class="tarjeta-titulo">Cavitación y Golpe de Ariete en Tuberías (Hidrodinámica Transitoria)</h3>
+          <p class="tarjeta-texto">
+            El golpe de ariete es una sobrepresión súbita que viaja en forma de onda por una tubería cuando el flujo de un fluido se detiene abruptamente (ej. al cerrar una válvula)[cite: 4]. La cavitación ocurre cuando la presión estática cae por debajo de la presión de vapor del líquido, formando burbujas que al implosionar producen ondas de choque destructivas[cite: 4].
+          </p>
+          
+          <code class="codigo-bloque">ΔP = ρ · a · Δv  |  σ = (P - P_v) / (½ · ρ · v²)</code>
+          <hr class="linea-divisora">
+          
+          <h4 class="tarjeta-subtitulo">Aplicación en Software</h4>
+          <p class="tarjeta-texto-claro">
+            Software de supervisión y gemelos digitales (Digital Twins) para plantas de tratamiento de agua o refrigeración nuclear (Sistemas SCADA), así como simuladores de gestión de submarinos o naces industriales (Barotrauma)[cite: 4].
+          </p>
+          
+          <details class="acordeon-contenedor">
+            <summary class="acordeon-resumen">Concepto físico aplicado</summary>
+            <p class="mt-2 text-slate-300 text-sm">
+              Al detectarse la orden de cierre de una válvula digital, el algoritmo calcula el pulso de presión transitoria (ΔP) multiplicando la densidad, la velocidad del sonido en el medio (a) y el diferencial de velocidad (Δv)[cite: 4]. Simultáneamente monitorea el índice de cavitación (σ) para activar fatiga de materiales o fracturas de tubería cuando se viola el umbral crítico[cite: 4].
+            </p>
+          </details>
+          <hr class="linea-divisora">
+          
+          <div class="caja-justificacion">
+            <h4 class="tarjeta-subtitulo">Justificación</h4>
+            <p class="tarjeta-texto">
+              Omitir el análisis hidrodinámico transitorio en sistemas de simulación y control industrial conduce a diseños que no pueden predecir explosiones de tuberías o averías mecánicas del mundo real[cite: 4]. Modelar estos fenómenos permite a la interfaz alertar al ingeniero sobre válvulas cerradas a velocidad peligrosa y simular escenarios de desastre en un ambiente virtual seguro sin arriesgar el hardware de la planta[cite: 4].
+            </p>
+          </div>
+        </div>
 
       </section>
 
@@ -782,41 +967,377 @@
         </div>
 
         <!-- Simulación 12: Misión Artemis (Delta V) -->
+<div class="tarjeta-multimedia">
+  <h3 class="titulo-multimedia">Simulación: Inyección Translunar (Cálculo de Delta-V)</h3>
+  <p class="tarjeta-texto mb-4">
+    Define la cantidad de propulsante que consumirá el motor principal. Observa cómo la ecuación de Tsiolkovski calcula matemáticamente el cambio de velocidad (Δv) necesario para escapar de la órbita terrestre.
+  </p>
+  
+  <div class="controles-interactivos">
+    <label class="etiqueta-control">Consumo Propulsante (kg):</label>
+    <input type="range" id="slider-artemis-combustible" min="1000" max="15000" step="1000" value="5000" class="slider-control">
+    <span id="display-artemis-combustible" class="display-control">5000 kg</span>
+    <button id="btn-artemis-burn" class="btn-simulacion bg-rose-600 hover:bg-rose-500 border-rose-800">
+      Ignición TLI
+    </button>
+  </div>
+
+  <div class="contenedor-simulacion-hud">
+    <!-- Panel principal de variables en tiempo real -->
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 p-4 border-b border-slate-800 text-xs">
+      <div class="hud-item-etiqueta">
+        Masa Inicial (m₀): <br><span id="hud-artemis-m0" class="hud-valor-cyan font-mono font-bold">25000 kg</span>
+      </div>
+      <div class="hud-item-etiqueta">
+        Masa Actual (m(t)): <br><span id="hud-artemis-mactual" class="hud-valor-amber font-mono font-bold">25000 kg</span>
+      </div>
+      <div class="hud-item-etiqueta">
+        Masa Final Est. (mf): <br><span id="hud-artemis-mf" class="hud-valor-emerald font-mono font-bold">20000 kg</span>
+      </div>
+      <div class="hud-item-etiqueta">
+        Vel. Escape (ve): <br><span class="hud-valor-purple font-mono font-bold">4.40 km/s</span>
+      </div>
+      <div class="hud-item-etiqueta col-span-2 sm:col-span-1 border-l border-slate-700 pl-3">
+        Presupuesto Δv: <br><span id="hud-artemis-deltav" class="text-white font-mono font-bold text-sm">0.00 km/s</span>
+      </div>
+    </div>
+
+    <!-- Bloque de Supuestos del Modelo (Solicitado por el profesor) -->
+    <div class="bg-slate-950/80 px-4 py-2 border-b border-slate-800 text-[11px] text-slate-400 flex flex-wrap gap-x-6 gap-y-1 justify-between items-center">
+      <span><strong class="text-slate-300">Supuestos del modelo:</strong></span>
+      <span>• Empuje en vacío ideal (<code class="text-slate-300">Isp constante</code>)</span>
+      <span>• Tasa de quema: <code class="text-slate-300">2000 kg/s</code></span>
+      <span>• Motor RL10 (<code class="text-slate-300">ve = 4.4 km/s</code>)</span>
+      <span>• Sin arrastre atmosférico ni gravedad diferencial</span>
+    </div>
+
+    <div class="canvas-envoltura">
+      <canvas id="artemisCanvas" width="500" height="250" class="canvas-simulacion"></canvas>
+    </div>
+  </div>
+</div>
+        <!-- Simulación 13: MAS Amortiguado -->
         <div class="tarjeta-multimedia">
-          <h3 class="titulo-multimedia">Simulación: Inyección Translunar (Cálculo de Delta-V)</h3>
+          <h3 class="titulo-multimedia">Simulación: Movimiento Armónico Simple Amortiguado</h3>
           <p class="tarjeta-texto mb-4">
-            Define la cantidad de propulsante que consumirá el motor principal. Observa cómo la ecuación de Tsiolkovski calcula matemáticamente el cambio de velocidad (Δv) necesario para escapar de la órbita terrestre.
+            Observa cómo la oscilación pierde amplitud progresivamente. La fuerza elástica intenta restaurar el equilibrio, mientras que el factor de amortiguamiento disipa la energía cinética en cada ciclo de tiempo.
           </p>
           
           <div class="controles-interactivos">
-            <label class="etiqueta-control">Consumo Propulsante (kg):</label>
-            <input type="range" id="slider-artemis-combustible" min="1000" max="15000" step="1000" value="5000" class="slider-control">
-            <span id="display-artemis-combustible" class="display-control">5000 kg</span>
-            <button id="btn-artemis-burn" class="btn-simulacion bg-rose-600 hover:bg-rose-500 border-rose-800">
-              Ignición TLI
-            </button>
+            <label class="etiqueta-control">Amortiguamiento (b):</label>
+            <input type="range" id="slider-mas-amortiguado" min="0.01" max="0.20" step="0.01" value="0.05" class="slider-control">
+            <span id="display-mas-amortiguado" class="display-control">0.05</span>
           </div>
 
           <div class="contenedor-simulacion-hud">
             <div class="hud-barra-datos-grid">
               <div class="hud-item-etiqueta">
-                Masa Inicial (m₀): <br><span id="hud-artemis-m0" class="hud-valor-cyan">25000 kg</span>
+                Posición (x): <br><span id="hud-mas-posicion" class="hud-valor-cyan">0.0 px</span>
               </div>
               <div class="hud-item-etiqueta">
-                Masa Final (mf): <br><span id="hud-artemis-mf" class="hud-valor-emerald">20000 kg</span>
+                F. Restitución: <br><span id="hud-mas-fuerza" class="hud-valor-purple">0.00 N</span>
               </div>
               <div class="hud-item-etiqueta">
-                Velocidad Eje (ve): <br><span class="hud-valor-amber">4.4 km/s</span>
+                F. Amortiguamiento: <br><span id="hud-mas-friccion" class="hud-valor-rose">0.00 N</span>
               </div>
               <div class="hud-item-etiqueta hud-item-divisor">
-                Presupuesto Δv: <br><span id="hud-artemis-deltav" class="text-white font-bold">0.00 km/s</span>
+                Amplitud Máxima: <br><span id="hud-mas-amplitud" class="text-white font-bold">100.0 px</span>
               </div>
             </div>
             <div class="canvas-envoltura">
-              <canvas id="artemisCanvas" width="500" height="250" class="canvas-simulacion"></canvas>
+              <canvas id="masAmortiguadoCanvas" width="500" height="250" class="canvas-simulacion"></canvas>
             </div>
           </div>
         </div>
+            <!-- Simulación: Péndulo de Torsión -->
+        <div class="tarjeta-multimedia">
+          <h3 class="titulo-multimedia">Simulación: Péndulo de Torsión</h3>
+          <p class="tarjeta-texto mb-4">
+            Modifica la constante elástica del alambre y el momento de inercia del disco. Observa cómo el torque de restitución es directamente proporcional al ángulo de torsión y cómo el periodo permanece independiente de la amplitud.
+          </p>
+          
+          <div class="controles-multiples">
+            <div class="control-grupo">
+              <label class="etiqueta-control text-cyan-400">Constante de Torsión (κ):</label>
+              <div class="control-slider-fila">
+                <input type="range" id="slider-torsion-kappa" min="0.05" max="0.5" step="0.01" value="0.15" class="slider-control">
+                <span id="display-torsion-kappa" class="display-control text-cyan-400">0.15</span>
+              </div>
+            </div>
+
+            <div class="control-grupo">
+              <label class="etiqueta-control text-emerald-400">Momento de Inercia (I):</label>
+              <div class="control-slider-fila">
+                <input type="range" id="slider-torsion-inercia" min="50" max="300" step="10" value="120" class="slider-control">
+                <span id="display-torsion-inercia" class="display-control text-emerald-400">120</span>
+              </div>
+            </div>
+
+            <div class="control-grupo">
+              <label class="etiqueta-control text-amber-400">Ángulo Inicial (θ₀):</label>
+              <div class="control-slider-fila">
+                <input type="range" id="slider-torsion-angulo" min="-3.14" max="3.14" step="0.1" value="1.57" class="slider-control">
+                <span id="display-torsion-angulo" class="display-control text-amber-400">1.57 rad</span>
+              </div>
+            </div>
+
+            <div>
+              <button id="btn-torsion-reiniciar" class="btn-simulacion w-full ml-0 h-10">
+                Soltar Péndulo
+              </button>
+            </div>
+          </div>
+
+          <div class="contenedor-simulacion-hud">
+            <div class="hud-barra-datos-grid">
+              <div class="hud-item-etiqueta hud-item-divisor">
+                <span class="text-slate-500 font-bold">PERIODO (T):</span> <br>
+                <span id="hud-torsion-periodo" class="text-white font-bold">0.00 s</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                Ángulo Actual (θ): <br><span id="hud-torsion-angulo" class="hud-valor-amber">0.00 rad</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                Torque Restitución (τ): <br><span id="hud-torsion-torque" class="hud-valor-cyan">0.00 N·m</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                Vel. Angular (ω): <br><span id="hud-torsion-omega" class="hud-valor-emerald">0.00 rad/s</span>
+              </div>
+            </div>
+            <div class="canvas-envoltura">
+              <canvas id="torsionCanvas" width="500" height="300" class="canvas-simulacion"></canvas>
+            </div>
+          </div>
+        </div>
+        <!-- Simulación: Ondas Estacionarias en Instrumentos Musicales -->
+        <div class="tarjeta-multimedia">
+          <h3 class="titulo-multimedia">Simulación: Ondas Estacionarias en Instrumentos Musicales</h3>
+          <p class="tarjeta-texto mb-6">
+            Explora cómo interfieren las ondas reflejadas en una cuerda sujeta en ambos extremos. Ajusta el número de armónico, la tensión y la densidad lineal para observar la formación de nodos, antinodos y el cambio en las frecuencias de resonancia.
+          </p>
+          
+          <!-- CONTROLES CORREGIDOS: Grid responsivo de 4 columnas con espaciado amplio -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-end mb-6 bg-slate-900/50 p-4 rounded-xl border border-slate-800">
+            
+            <!-- Control: Armónico -->
+            <div class="flex flex-col gap-2">
+              <div class="flex justify-between items-center">
+                <label class="text-sm font-semibold text-amber-400">Armónico (n):</label>
+                <span id="display-onda-armonico" class="text-sm font-bold text-amber-400 font-mono">2° Armónico</span>
+              </div>
+              <input type="range" id="slider-onda-armonico" min="1" max="6" step="1" value="2" class="w-full accent-amber-400 cursor-pointer h-2 bg-slate-700 rounded-lg">
+            </div>
+
+            <!-- Control: Tensión -->
+            <div class="flex flex-col gap-2">
+              <div class="flex justify-between items-center">
+                <label class="text-sm font-semibold text-cyan-400">Tensión (T):</label>
+                <span id="display-onda-tension" class="text-sm font-bold text-cyan-400 font-mono">40 N</span>
+              </div>
+              <input type="range" id="slider-onda-tension" min="10" max="100" step="5" value="40" class="w-full accent-cyan-400 cursor-pointer h-2 bg-slate-700 rounded-lg">
+            </div>
+
+            <!-- Control: Densidad Lineal -->
+            <div class="flex flex-col gap-2">
+              <div class="flex justify-between items-center">
+                <label class="text-sm font-semibold text-emerald-400">Densidad (μ):</label>
+                <span id="display-onda-densidad" class="text-sm font-bold text-emerald-400 font-mono">0.004 kg/m</span>
+              </div>
+              <input type="range" id="slider-onda-densidad" min="0.001" max="0.010" step="0.001" value="0.004" class="w-full accent-emerald-400 cursor-pointer h-2 bg-slate-700 rounded-lg">
+            </div>
+
+            <!-- Control: Botón -->
+            <div class="w-full">
+              <button id="btn-onda-pausa" class="w-full h-10 px-4 bg-cyan-600 hover:bg-cyan-500 text-white font-semibold rounded-lg transition-colors duration-200 shadow-lg shadow-cyan-900/30 text-sm flex items-center justify-center">
+                Pausar / Reanudar
+              </button>
+            </div>
+
+          </div>
+
+          <!-- HUD de Datos y Canvas -->
+          <div class="contenedor-simulacion-hud">
+            <div class="hud-barra-datos-grid">
+              <div class="hud-item-etiqueta hud-item-divisor">
+                <span class="text-slate-500 font-bold">FRECUENCIA (f):</span> <br>
+                <span id="hud-onda-frecuencia" class="text-white font-bold">0.00 Hz</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                Long. de Onda (λ): <br><span id="hud-onda-lambda" class="hud-valor-amber">0.00 m</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                Vel. de Onda (v): <br><span id="hud-onda-velocidad" class="hud-valor-cyan">0.00 m/s</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                Nodos / Antinodos: <br><span id="hud-onda-nodos" class="hud-valor-emerald">0 / 0</span>
+              </div>
+            </div>
+            <div class="canvas-envoltura">
+              <canvas id="ondasCanvas" width="500" height="300" class="canvas-simulacion"></canvas>
+            </div>
+          </div>
+        </div>
+        <!-- Simulación 16: Presión sobre las Paredes de un Contenedor -->
+        <div class="tarjeta-multimedia">
+          <h3 class="titulo-multimedia">Simulación: Presión sobre las Paredes de un Contenedor (Hidrostática)</h3>
+          <p class="tarjeta-texto mb-4">
+            Modifica la altura del líquido para observar cómo la presión hidrostática se incrementa linealmente con la profundidad, intensificando los vectores de fuerza en la base del muro de contención.
+          </p>
+          
+          <div class="controles-interactivos">
+            <label class="etiqueta-control">Altura del Líquido (h):</label>
+            <input type="range" id="slider-presion-altura" min="1" max="10" step="0.5" value="6" class="slider-control">
+            <span id="display-presion-altura" class="display-control">6.0 m</span>
+          </div>
+
+          <div class="contenedor-simulacion-hud">
+            <div class="hud-barra-datos-grid">
+              <div class="hud-item-etiqueta">
+                Densidad (ρ): <br><span class="hud-valor-cyan">1000 kg/m³</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                Presión Base (P_max): <br><span id="hud-presion-max" class="hud-valor-rose">0.0 kPa</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                Presión Media: <br><span id="hud-presion-media" class="hud-valor-purple">0.0 kPa</span>
+              </div>
+              <div class="hud-item-etiqueta hud-item-divisor">
+                Fuerza Total (F): <br><span id="hud-presion-fuerza" class="text-white font-bold">0.0 kN</span>
+              </div>
+            </div>
+            <div class="canvas-envoltura">
+              <canvas id="presionParedCanvas" width="500" height="300" class="canvas-simulacion"></canvas>
+            </div>
+          </div>
+        </div>
+        <!-- Simulación 17: Relación entre Presión y Velocidad (Bernoulli) -->
+        <div class="tarjeta-multimedia">
+          <h3 class="titulo-multimedia">Simulación: Presión y Velocidad de un Fluido (Tubo de Venturi / Aerodinámica)</h3>
+          <p class="tarjeta-texto mb-4">
+            Observa cómo se comportan las partículas del fluido al pasar por una zona de estrechamiento (aplicable a ductos automotrices, perfiles alares de aviación o efectos en balones deportivos). A medida que el canal se estrecha, la velocidad del flujo aumenta drásticamente y su presión estática disminuye.
+          </p>
+          
+          <!-- Controles interactivos con estilos consistentes a tus módulos previos -->
+          <div class="controles-multiples">
+            <div class="control-grupo">
+              <label class="etiqueta-control text-cyan-400">Velocidad de Entrada (v₁):</label>
+              <div class="control-slider-fila">
+                <input type="range" id="slider-bernoulli-vel" min="2" max="15" step="0.5" value="5" class="slider-control">
+                <span id="display-bernoulli-vel" class="display-control text-cyan-400">5.0 m/s</span>
+              </div>
+            </div>
+
+            <div class="control-grupo">
+              <label class="etiqueta-control text-emerald-400">Estrechamiento del Canal:</label>
+              <div class="control-slider-fila">
+                <input type="range" id="slider-bernoulli-area" min="0.3" max="0.9" step="0.05" value="0.5" class="slider-control">
+                <span id="display-bernoulli-area" class="display-control text-emerald-400">50%</span>
+              </div>
+            </div>
+
+            <div class="control-grupo">
+              <label class="etiqueta-control text-amber-400">Tipo de Aplicación:</label>
+              <div class="control-slider-fila">
+                <select id="select-bernoulli-ejemplo" class="w-full bg-slate-800 text-slate-200 border border-slate-700 rounded-lg h-9 px-2 text-sm font-semibold focus:outline-none focus:border-cyan-500">
+                  <option value="venturi">Ducto / Automóvil (Venturi)</option>
+                  <option value="avion">Perfil Alar (Avión)</option>
+                  <option value="balon">Efecto Magnus (Futbol / Tenis)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <button id="btn-bernoulli-reset" class="btn-simulacion w-full ml-0 h-10">
+                Reiniciar Flujo
+              </button>
+            </div>
+          </div>
+
+          <!-- HUD de Variables en Tiempo Real y Canvas de Animación -->
+          <div class="contenedor-simulacion-hud">
+            <div class="hud-barra-datos-grid">
+              <div class="hud-item-etiqueta hud-item-divisor">
+                <span class="text-slate-500 font-bold">ZONA ANCHA (P₁):</span> <br>
+                <span id="hud-bernoulli-p1" class="text-white font-bold">101.3 kPa</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                Velocidad Central (v₂): <br><span id="hud-bernoulli-v2" class="hud-valor-amber">10.0 m/s</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                Presión Estrecha (P₂): <br><span id="hud-bernoulli-p2" class="hud-valor-cyan">0.0 kPa</span>
+              </div>
+              <div class="hud-item-etiqueta">
+                Fuerza Resultante: <br><span id="hud-bernoulli-fuerza" class="hud-valor-rose">0.0 N</span>
+              </div>
+            </div>
+            <div class="canvas-envoltura">
+              <canvas id="bernoulliCanvas" width="500" height="280" class="canvas-simulacion"></canvas>
+            </div>
+          </div>
+        </div>
+        <!-- Simulación 18: Cavitación y Golpe de Ariete en Tuberías -->
+<div class="tarjeta-multimedia">
+  <h3 class="titulo-multimedia">Simulación: Cavitación y Golpe de Ariete en Tuberías (Hidrodinámica Transitoria)</h3>
+  <p class="tarjeta-texto mb-4">
+    Modifica la velocidad del flujo y la celeridad de onda del fluido. Cierra súbitamente la válvula para generar una onda de sobrepresión transitoria ($\Delta P$) que retrocede por la tubería[cite: 32]. Si el índice de cavitación ($\sigma$) desciende por debajo del umbral crítico, implosionarán burbujas de vapor generando riesgo de fractura estructural[cite: 32].
+  </p>
+  
+  <div class="controles-multiples">
+    <div class="control-grupo">
+      <label class="etiqueta-control text-cyan-400">Velocidad de Flujo (v):</label>
+      <div class="control-slider-fila">
+        <input type="range" id="slider-ariete-vel" min="1" max="15" step="0.5" value="6" class="slider-control">
+        <span id="display-ariete-vel" class="display-control text-cyan-400">6.0 m/s</span>
+      </div>
+    </div>
+
+    <div class="control-grupo">
+      <label class="etiqueta-control text-emerald-400">Celeridad de Onda (a):</label>
+      <div class="control-slider-fila">
+        <input type="range" id="slider-ariete-sonido" min="800" max="1480" step="20" value="1200" class="slider-control">
+        <span id="display-ariete-sonido" class="display-control text-emerald-400">1200 m/s</span>
+      </div>
+    </div>
+
+    <div class="control-grupo">
+      <label class="etiqueta-control text-amber-400">Presión Estática (P):</label>
+      <div class="control-slider-fila">
+        <input type="range" id="slider-ariete-presion" min="100" max="400" step="10" value="200" class="slider-control">
+        <span id="display-ariete-presion" class="display-control text-amber-400">200 kPa</span>
+      </div>
+    </div>
+
+    <div class="flex gap-2">
+      <button id="btn-ariete-cerrar" class="btn-simulacion w-full ml-0 h-10 bg-rose-600 hover:bg-rose-500 border-rose-800">
+        Cerrar Válvula
+      </button>
+      <button id="btn-ariete-reset" class="btn-simulacion w-full ml-0 h-10 bg-slate-700 hover:bg-slate-600 border-slate-600">
+        Abrir Flujo
+      </button>
+    </div>
+  </div>
+
+  <div class="contenedor-simulacion-hud">
+    <div class="hud-barra-datos-grid">
+      <div class="hud-item-etiqueta hud-item-divisor">
+        <span class="text-slate-500 font-bold">ÍNDICE CAVITACIÓN (σ):</span> <br>
+        <span id="hud-ariete-sigma" class="text-white font-bold">11.0</span>
+      </div>
+      <div class="hud-item-etiqueta">
+        Sobrepresión (ΔP): <br><span id="hud-ariete-deltap" class="hud-valor-rose">0.00 MPa</span>
+      </div>
+      <div class="hud-item-etiqueta">
+        Presión Máxima: <br><span id="hud-ariete-pmax" class="hud-valor-purple">200.0 kPa</span>
+      </div>
+      <div class="hud-item-etiqueta">
+        Estado del Sistema: <br><span id="hud-ariete-estado" class="hud-valor-emerald font-bold">ESTABLE</span>
+      </div>
+    </div>
+    <div class="canvas-envoltura">
+      <canvas id="arieteCanvas" width="500" height="280" class="canvas-simulacion"></canvas>
+    </div>
+  </div>
+</div>
       </section>
       <section id="codigo-fisico" class="contenedor-main mt-16">
       <h2 class="titulo-seccion">El Motor Físico: Código Algorítmico</h2>
@@ -1011,6 +1532,120 @@ deltaVTotal = velocidadEscape * Math.log(proporcionMasa);
 // Detener ignición al alcanzar masa objetivo
 if (currentMass <= targetMass) isBurning = false;</code></pre>
         </div>
+
+      
+      <!-- 13. MAS Amortiguado -->
+       <div class="tarjeta">
+          <h3 class="tarjeta-titulo">13. MAS Amortiguado (Amortiguador Dinámico)</h3>
+          <p class="tarjeta-texto mb-3">Se combina la fuerza de restitución elástica con una fuerza de fricción viscosa contraria al vector velocidad ($F = -kx - bv$), convergiendo en un reposo estable.</p>
+<pre class="bg-slate-950 p-4 rounded-lg text-xs text-cyan-400 font-mono border border-slate-800 whitespace-pre-wrap break-words"><code>// Ley de Hooke + Fricción Viscosa: F = -k*x - b*v
+const fRestitucion = -constanteK * posicionX;
+const fAmortiguada = -coeficienteB * velocidadX;
+const fuerzaNeta = fRestitucion + fAmortiguada;
+
+// Aceleración y actualización cinemática
+const aceleracionX = fuerzaNeta / masa;
+velocidadX += aceleracionX * dt;
+posicionX += velocidadX * dt;</code></pre>
+        </div>
+        <!-- 14. Péndulo de Torsión -->
+<div class="tarjeta">
+  <h3 class="tarjeta-titulo">14. Péndulo de Torsión</h3>
+  <p class="tarjeta-texto mb-3">El alambre retorcido genera un torque restaurador opuesto al desplazamiento angular. Se aplica la segunda ley de Newton en su forma rotacional y un ligero factor de amortiguamiento para simular la fricción interna del material.</p>
+<pre class="bg-slate-950 p-4 rounded-lg text-xs text-cyan-400 font-mono border border-slate-800 whitespace-pre-wrap break-words"><code>// 1. Torque de restitución: τ = -κ * θ
+const torqueRestitucion = -kappa * theta;
+
+// 2. Aceleración angular: α = τ / I
+const alfa = torqueRestitucion / inercia;
+
+// 3. Integración de Euler (Rotación del disco)
+omega += alfa * dt;
+omega *= 0.999; // Disipación por fricción del alambre
+theta += omega * dt;
+
+// 4. Periodo Teórico independiente de la amplitud: T = 2π * sqrt(I / κ)
+const periodoTeorico = 2 * Math.PI * Math.sqrt(inercia / (kappa * 1000));</code></pre>
+</div>
+<!-- 15. Ondas Estacionarias -->
+<div class="tarjeta">
+  <h3 class="tarjeta-titulo">15. Ondas Estacionarias en Instrumentos Musicales</h3>
+  <p class="tarjeta-texto mb-3">Una onda estacionaria resulta de la interferencia de dos ondas de igual amplitud y frecuencia que viajan en sentidos opuestos. La velocidad de propagación depende mecánicamente de la tensión y la densidad lineal de la cuerda.</p>
+<pre class="bg-slate-950 p-4 rounded-lg text-xs text-cyan-400 font-mono border border-slate-800 whitespace-pre-wrap break-words"><code>// 1. Velocidad de onda en una cuerda tensa: v = sqrt(T / mu)
+const velocidad = Math.sqrt(tension / densidadLineal);
+
+// 2. Longitud de onda para el armónico n en cuerda de longitud L: lambda = 2L / n
+const lambda = (2 * longitudCuerda) / armonico;
+
+// 3. Frecuencia del armónico: f = v / lambda
+const frecuencia = velocidad / lambda;
+
+// 4. Ecuación de onda estacionaria: y(x, t) = 2A * sin(k*x) * cos(omega*t)
+const k = (armonico * Math.PI) / longitudCuerda;
+const omega = 2 * Math.PI * frecuencia;
+const y = amplitud * Math.sin(k * x) * Math.cos(omega * t);</code></pre>
+</div>
+<!-- 16. Presión Hidrostática -->
+        <div class="tarjeta">
+          <h3 class="tarjeta-titulo">16. Presión sobre las Paredes de un Contenedor (Hidrostática)</h3>
+          <p class="tarjeta-texto mb-3">La presión crece linealmente según la profundidad vertical del fluido. En cada fotograma, el motor integra el perfil de carga sumando fuerzas perpendiculares sobre cada vértice de la malla poligonal del muro.</p>
+<pre class="bg-slate-950 p-4 rounded-lg text-xs text-cyan-400 font-mono border border-slate-800 whitespace-pre-wrap break-words"><code>// 1. Presión estática máxima en el fondo: P = rho * g * h
+const presionMax = densidad * gravedad * alturaFluido;
+
+// 2. Presión media para pared vertical plana
+const presionMedia = presionMax / 2;
+
+// 3. Fuerza de empuje total (F = P_media * Área)
+const areaContacto = anchoPared * alturaFluido;
+const fuerzaTotal = presionMedia * areaContacto;
+
+// 4. Integración de vector de fuerza perpendicular por vértice
+const profundidadVert = Math.max(0, alturaFluido - vertice.y);
+vertice.fuerzaX = densidad * gravedad * profundidadVert;</code></pre>
+        </div>
+        <!-- 17. Relación entre Presión y Velocidad (Bernoulli / Venturi) -->
+        <div class="tarjeta">
+          <h3 class="tarjeta-titulo">17. Relación entre Presión y Velocidad (Efecto Bernoulli / Aerodinámica)</h3>
+          <p class="tarjeta-texto mb-3">
+            Demuestra el Principio de Bernoulli: al obligar a las líneas de corriente a converger (o acelerarse sobre una superficie curva como un ala de avión o un balón con efecto), su velocidad lineal aumenta, provocando una caída simultánea en su presión estática que genera sustentación o fuerzas laterales[cite: 22].
+          </p>
+<pre class="bg-slate-950 p-4 rounded-lg text-xs text-cyan-400 font-mono border border-slate-800 whitespace-pre-wrap break-words"><code>// 1. Ecuación de Continuidad (A1 * v1 = A2 * v2)
+// A menor sección de paso (o mayor combadura), la velocidad aumenta
+const velPaso = velEntrada * (areaEntrada / areaEstrechamiento);
+
+// 2. Principio de Bernoulli (P1 + 0.5*ρ*v1² = P2 + 0.5*ρ*v2²)
+// Despejamos la caída de presión en la zona de alta velocidad[cite: 22]
+const caidaPresion = 0.5 * densidadFluido * (Math.pow(velPaso, 2) - Math.pow(velEntrada, 2));
+const presionEstrechamiento = presionBase - caidaPresion;
+
+// 3. Vector de Fuerza resultante (Aerodinámica / Efecto Magnus)
+// Al existir diferencia de presión entre caras opuestas, se genera una fuerza neta[cite: 22]
+const fuerzaSustentacion = caidaPresion * areaSuperficieContacto;</code></pre>
+        </div>
+
+        <!-- 18. Cavitación y Golpe de Ariete -->
+<div class="tarjeta">
+  <h3 class="tarjeta-titulo">18. Cavitación y Golpe de Ariete en Tuberías (Hidrodinámica Transitoria)</h3>
+  <p class="tarjeta-texto mb-3">
+    Al cerrarse súbitamente una válvula digital, el algoritmo calcula el pulso de sobrepresión transitoria ($\Delta P$) multiplicando la densidad, la velocidad del sonido en el medio ($a$) y el diferencial de velocidad ($\Delta v$)[cite: 32]. Simultáneamente evalúa el índice de cavitación ($\sigma$) para advertir sobre fatiga estructural cuando se viola el umbral crítico[cite: 32].
+  </p>
+<pre class="bg-slate-950 p-4 rounded-lg text-xs text-cyan-400 font-mono border border-slate-800 whitespace-pre-wrap break-words"><code>// 1. Pulso de presión por Golpe de Ariete (Ecuación de Joukowsky)
+// ΔP = ρ * a * Δv
+const deltaP = (densidad * celeridad * velFlujo) / 1000000; // Resultado en MPa
+
+// 2. Presión máxima alcanzada en la pared del conducto
+const presionMax = presionEstatica + (deltaP * 1000); // kPa
+
+// 3. Índice de Cavitación (σ)
+// σ = (P - Pv) / (0.5 * ρ * v²)
+const presionDinamica = 0.5 * densidad * Math.pow(velFlujo, 2);
+const sigma = ((presionEstatica * 1000) - presionVapor) / presionDinamica;
+
+// 4. Detección de implosión por cavitación transitoria
+if (sigma < 1.5) {
+  sistemaEnCavitacion = true;
+  generarBurbujasImplosion(posicionValvula);
+}</code></pre>
+</div>
 
       </div>
     </section>

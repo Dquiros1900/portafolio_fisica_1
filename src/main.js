@@ -13,6 +13,13 @@ import {iniciarSimulacionTorque} from './simulaciones/torque.js';
 import {iniciarSimulacionMomentoAngular} from './simulaciones/momentoAngular.js';
 import {iniciarSimulacionSatelite} from './simulaciones/satelite.js';
 import {iniciarSimulacionArtemis} from './simulaciones/artemis.js';
+import {initMASAmortiguado} from './simulaciones/masAmortiguado.js';
+import {initPénduloTorsion} from './simulaciones/penduloTorsiones.js';
+import {initOndasEstacionarias} from './simulaciones/ondasEstacionarias.js';
+import {initPresiónParedes} from './simulaciones/presionHidrostatica.js';
+import {iniciarSimulacionBernoulli} from './simulaciones/Bernoulli.js';
+import {iniciarSimulacionAriete} from './simulaciones/golpeAriete.js';
+
 
 // 2. Esperar a que el DOM esté completamente cargado antes de inyectar nada
 document.addEventListener('DOMContentLoaded', () => {
@@ -32,4 +39,10 @@ document.addEventListener('DOMContentLoaded', () => {
   iniciarSimulacionMomentoAngular();
   iniciarSimulacionSatelite();
   iniciarSimulacionArtemis();
+  initMASAmortiguado();
+  initPénduloTorsion();
+  initOndasEstacionarias();
+  initPresiónParedes();
+  iniciarSimulacionBernoulli();
+  iniciarSimulacionAriete();
 });
